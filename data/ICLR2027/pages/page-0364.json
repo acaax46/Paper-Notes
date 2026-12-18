@@ -1,0 +1,1407 @@
+{
+  "schemaVersion": 2,
+  "page": 364,
+  "pageSize": 30,
+  "totalPages": 364,
+  "totalPapers": 10895,
+  "generatedAt": "2026-12-18T16:41:16.987Z",
+  "papers": [
+    {
+      "id": 62214,
+      "number": 62214,
+      "forum": "85Z2N9E3ZL",
+      "title": "Decoupling Time and Space in Controlled Differential Equations for Exact Interaction-Order Decomposition",
+      "abstract": "Selective state-space models (SSMs) and linear controlled differential equations (CDEs) model long sequences efficiently, but diagonal transitions limit cross-channel interactions and dense transitions are expensive to compose. We propose the Tensor-Decoupled CDE (TD-CDE), a graded linear CDE in which each level evolves under a diagonal, input-dependent decay and is driven by a Tensor Train (TT) contraction of the previous level with the gated path increment, so channel mixing stays out of the scan. Without decay and gating, TD-CDE computes a TT-structured linear functional of the truncated signature, which gives an exact-representation separation from rank-1 (CP) TD-CDE. Multilinearity in the TT cores gives exact additive decompositions of a single layer's output by level, word and space-time stratum. Holding gates at step endpoints caps the order of a selective discretization at one; restoring the within-step Chen terms makes predictions nearly invariant to test-time subsampling even with a causal first-order scheme (6 vs. 30 of 1,275 predictions flipped on SelfRegulationSCP1). On the Log-NCDE benchmark, TD-CDE has the fourth-best average rank of eleven models and is in the top group on SelfRegulationSCP1 and SCP2.",
+      "keywords": [
+        "path signature",
+        "mamba"
+      ],
+      "tldr": "",
+      "primaryArea": "learning on time series and dynamical systems",
+      "venue": "ICLR 2027 Conference Submission",
+      "venueId": "ICLR.cc/2027/Conference/Submission",
+      "openreviewUrl": "https://openreview.net/forum?id=85Z2N9E3ZL",
+      "pdfUrl": "https://openreview.net/pdf/db18416c96c3888b4d19138b45aa80f22b6172be.pdf",
+      "supplementaryUrl": null,
+      "bibtex": "@inproceedings{\nanonymous2026decoupling,\ntitle={Decoupling Time and Space in Controlled Differential Equations for Exact Interaction-Order Decomposition},\nauthor={Anonymous},\nbooktitle={Submitted to The Fifteenth International Conference on Learning Representations},\nyear={2026},\nurl={https://openreview.net/forum?id=85Z2N9E3ZL},\nnote={under review}\n}",
+      "decision": "Accept",
+      "decisionDate": "2026-12-17T06:53:33.376Z",
+      "decisionDetails": {
+        "decision": "Accept",
+        "comment": "",
+        "title": "Paper Decision",
+        "noteId": "kyYGTCuUqt",
+        "cdate": 1797490413376,
+        "date": "2026-12-17T06:53:33.376Z",
+        "signatures": [
+          "ICLR.cc/2027/Conference/Program_Chairs"
+        ]
+      },
+      "averageRating": 3,
+      "ratings": [
+        3,
+        3,
+        3
+      ],
+      "ratingStats": {
+        "reviewCount": 3,
+        "numericCount": 3,
+        "average": 3,
+        "min": 3,
+        "max": 3
+      },
+      "dimensionAverages": {
+        "confidence": 3,
+        "soundness": 2,
+        "presentation": 2,
+        "informativeness": 2.33
+      },
+      "reviewCount": 3,
+      "rebuttalCount": 0,
+      "commentCount": 0,
+      "reviews": [
+        {
+          "id": "sJl46fPgWJ",
+          "index": 1,
+          "forum": "85Z2N9E3ZL",
+          "replyto": "85Z2N9E3ZL",
+          "reviewer": "Reviewer_n29R",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62214/Reviewer_n29R"
+          ],
+          "cdate": 1791197193040,
+          "date": "2026-10-05T10:46:33.040Z",
+          "rating": 3,
+          "ratingRaw": 3,
+          "confidence": 3,
+          "confidenceRaw": 3,
+          "soundness": 2,
+          "soundnessRaw": 2,
+          "presentation": 2,
+          "presentationRaw": 2,
+          "informativeness": 2,
+          "informativenessRaw": 2,
+          "paperSummary": "The paper proposes TD-CDE, which decouples temporal evolution from cross-channel interaction using diagonal selective dynamics and Tensor Train decomposition. It provides theoretical analysis of high-order interactions and exact conditional attribution, and shows strong performance particularly on datasets with strong order-dependent structure.",
+          "criticalStrengths": "1. Strong theoretical motivation: The paper clearly explains why diagonal or commuting dynamics can miss higher-order cross-channel interactions, and proposes a principled tensorized solution.\n\n2. Good alignment between theory and experiments: TD-CDE performs best on the datasets identified as having strong order-dependent structure, and the resolution-transfer experiments provide convincing evidence for the proposed high-order discretization.",
+          "criticalWeaknesses": "1. The empirical gains are concentrated on a small number of datasets. TD-CDE shows large improvements mainly on SelfRegulationSCP1 and EigenWorms, while its performance is similar or worse than the strongest baseline on several other datasets.\n\n2. The meaning of “exact interaction-order decomposition” is somewhat conditional. The decomposition is exact for fixed gates and computational pathways, but its interpretation as interaction order in the original input space requires additional assumptions.",
+          "questionsForAuthors": "1. Can the authors provide additional real-world datasets with strong order-dependent structure to demonstrate that the observed gains generalize beyond the two main datasets?  \n\n2. Can the authors clarify more explicitly when the exact decomposition corresponds to interaction order in the original input variables rather than only an exact decomposition of model computation?\n\n3. In camer ready, could you give us the architecture figure of your model, which can make your idea more clear?",
+          "flagForEthicsReview": "No"
+        },
+        {
+          "id": "MTfcbyu3oq",
+          "index": 2,
+          "forum": "85Z2N9E3ZL",
+          "replyto": "85Z2N9E3ZL",
+          "reviewer": "Reviewer_CkcH",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62214/Reviewer_CkcH"
+          ],
+          "cdate": 1791682490438,
+          "date": "2026-10-11T01:34:50.438Z",
+          "rating": 3,
+          "ratingRaw": 3,
+          "confidence": 3,
+          "confidenceRaw": 3,
+          "soundness": 2,
+          "soundnessRaw": 2,
+          "presentation": 2,
+          "presentationRaw": 2,
+          "informativeness": 2,
+          "informativenessRaw": 2,
+          "paperSummary": "This paper proposes Tensor-Decoupled CDE (TD-CDE), an architecture based on state-space models (SSMs) that separates temporal state evolution from cross-channel interactions. By combining diagonal state transitions with Tensor Train decomposition, the proposed model efficiently captures the high-order temporal interactions while maintaining the computational complexity of diagonal SSMs. Theoretical analyses on the expressiveness of the method and the robustness of numerical discretization is presented, followed by empirical evaluations on multivariate time-series classification tasks and resolution robustness.",
+          "criticalStrengths": "* The paper studies an interesting problem of improving the expressiveness of diagonal SSMs while maintaining computational efficiency. The proposed architecture is mathematically grounded, and the theoretical analysis provides useful insights into the representation of high-order temporal interactions.\n* The order profiler discussed in the experiment section is a good validation of the theoretical advantage of the model. Many of the prior SSM advancements I have seen are based on some new architectures with a heuristic benefit that the method should bring, but a lot of them miss clear empirical evidence to show that theoretical benefit. This paper, however, clearly connects the theoretical benefits to the empirical gains/losses by comparing the performance difference between the model and the baseline to the order-profile scores, which are a proxy for the theoretical benefit.",
+          "criticalWeaknesses": "* The presentation is dense and very difficult to follow. The paper introduces a lot of notations without appropriate explanation of what they are (e.g., the notations in eq. (1)). In addition, the notation does not follow the standard notation used by everyone in the SSM community. I believe the paper could substantially improve its clarity by:\n   * Presenting in equations the prior SSM designs, such as S4, S5, Mamba, before discussing the new aspect introduced in the proposed method, and more importantly, a direct comparison of the proposed method to the existing architectures.\n   * Some figures that show the connections and distinctions between the architectures, which highlight the main motivation for the proposed method.\n* The theoretical analysis focuses on a simplified setting, with one-layer of SSM and no normalization or MLP post-processing. It is unclear how these results would change in multi-layer selective SSM architectures (which is what everyone uses in the real-world), where nonlinearities and interactions across layers can substantially increase expressiveness. Therefore, the theoretical limitations identified for diagonal systems do not necessarily translate into the limitations of practical deep Mamba models.",
+          "questionsForAuthors": "1. Could the authors provide a more intuitive explanation of the proposed architecture? It would be most efficient to start from a standard selective SSM equation (e.g., Mamba, and using the standard notations of $\\mathbf{A}, \\mathbf{B}, \\mathbf{C},$ and $\\mathbf{D}$) and show how the proposed TD-CDE modifies it. A unified notation and a concrete example in a simplified setting would make the contribution much easier to understand.\n2. How do the computational costs (in terms of the wallclock measurement than an aymptotic analysis) of TD-CDE compare with conventional Mamba architectures in practice, especially when using the higher-order discretization scheme proposed in the paper?",
+          "flagForEthicsReview": "No"
+        },
+        {
+          "id": "WzfzqlLh3o",
+          "index": 3,
+          "forum": "85Z2N9E3ZL",
+          "replyto": "85Z2N9E3ZL",
+          "reviewer": "Reviewer_7jkJ",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62214/Reviewer_7jkJ"
+          ],
+          "cdate": 1792669705610,
+          "date": "2026-10-22T11:48:25.610Z",
+          "rating": 3,
+          "ratingRaw": 3,
+          "confidence": 3,
+          "confidenceRaw": 3,
+          "soundness": 2,
+          "soundnessRaw": 2,
+          "presentation": 2,
+          "presentationRaw": 2,
+          "informativeness": 3,
+          "informativenessRaw": 3,
+          "paperSummary": "TD-CDE is a selective linear CDE with a graded state: each level $m$ evolves under a diagonal, input-dependent decay, and level $m$ is driven by a tensor-train core contracting level $m−1$ with the gated path increment. Without decay and gating this computes a TT-structured linear functional of the truncated signature. The paper's second thread is how such models should be discretised: it contrasts the usual endpoint scheme with a corrected scheme that restores the within-step Chen/simplex terms, uses exponential-integrator and Gauss–Legendre weights and reconstructs the path cubically, and proposes an empirical \"order contract\" over five error axes. Experiments on nine UEA datasets compare accuracy against SLiCE and Mamba; a SelfRegulationSCP1 study shows A7h is nearly invariant to test-time subsampling while A0 and Mamba are not; and multilinearity in the cores gives exact additive decompositions of the logit by level, word and stratum. The theory consists of a CP-vs-TT exact-representation separation, a depth separation against depth-one diagonal models and a TT-SVD trajectory bound.",
+          "criticalStrengths": "1. The discretisation of selective CDEs is taken seriously, which is rare in the SSM literature. The point that holding input-dependent gates at the step endpoint caps the global order at one regardless of how accurately the decay is integrated, and the separation of error sources into axes are useful. \n2. The interpretability claims are carefully scoped. The paper repeatedly states that word/stratum shares are conditional on fixed gates and decays, are not input-removal effects, and coincide with iterated integrals only in the ungated, zero-decay limit.\n3. The proof of Thm 4.1 is correct and clean for what it states (identifiability via the multilinear monomial, the interleaved-matricisation witness, the remark on why symmetric powers would not do), and the numerical engineering (FP64 exponent budget, chunking, scheme-agnostic scan kernel) is well documented.",
+          "criticalWeaknesses": "1. The abstract's main theorem is not in the paper, and the paper's own results contradict it. The abstract claims a proof that commuting-generator models, diagonal SSMs included, \"realise only the shuffle subalgebra and cannot represent … Lévy area at any width\". There is no such theorem. Meanwhile Table 5(b) shows a one-level model with a live gate fitting the Lévy-area target, and the depth-one class of Definition I.1 contains $\\int x^1dx^2 − \\int x^2dx^1$ outright. The claim can only hold for CDEs with fixed commuting generators, which Mamba is not. The abstract's \"synthetic tasks that challenge existing models like Mamba\" has no experiment behind it either: Table 5(b) compares TD-CDE variants only.\n\n\n2. The expressivity theorems compare against the wrong classes, and the conclusion oversells them. Thm 4.1 is CP versus TT: the \"diagonal\" class it beats is TD-CDE at rank one, and given the linear independence of level-K signature terms the bound is Khrulkov et al.'s. The proof of Thm I.4 needs the output to be additive over concatenated path segments; that fails with input-dependent decay, and with a Mamba-style readout $C(x_T)$: on the paper's own witness family, $x^3_T\\cdot\\int x^1dx^3 reproduces the target exactly. Neither result covers a selective SSM as actually used, yet the conclusion claims TD-CDE \"theoretically guarantees superior spatio-temporal expressivity beyond standard diagonal SSMs\". The core idea, low-rank tensor projections of the signature built level by level, is also very close to Seq2Tens (Tóth, Bonnier & Oberhauser, ICLR 2021), which is not cited; nor are Neural CDEs (Kidger et al., 2020).\n\n\n3. The accuracy numbers are not strong enough to carry the claims. Several of the re-run baselines in Table 2 sit at chance: 48.8% and 48.3% on the two binary tasks SCP2 and MotorImagery, and 22.5% on four-class EthanolConcentration, where the published numbers are roughly 54, 54 and 34. Against those published numbers TD-CDE is clearly worse on EC, SCP2, MI and Heartbeat and about level on SCP1 and EigenWorms.",
+          "questionsForAuthors": "- Where is the theorem on commuting generators and the shuffle subalgebra? Which model class does it cover, and how does it reconcile with Table 5(b) and with Definition I.1 containing $\\int x^1dx^2$?\n- Can you add a Chen-consistent, low-order, causal scheme to Table 3 to separate numerical order from the inclusion of the simplex terms (and from non-causal look-ahead)?\n- Can Table 2 be reported with seeds, standard deviations and baseline parameter counts? Why are the re-run SCP2, MI and EC baselines at chance level?\n- How do SLiCE, Log-NCDE and an S5/S4D model with $\\Delta$ = physical $\\Delta$t behave under the subsampling protocol of Table 3?",
+          "flagForEthicsReview": "No"
+        }
+      ],
+      "rebuttals": [],
+      "comments": [],
+      "metaReview": {
+        "id": "eVibYOvnk8",
+        "forum": "85Z2N9E3ZL",
+        "text": "This paper proposes a controlled differential equation architecture that decouples temporal dynamics from spatial interactions, enabling an exact decomposition of the model output by iterated-integral order.\n\nThe reviewers initially raised several important concerns regarding the scope of the theoretical claims, the interpretation of the proposed decomposition, the reliability of the empirical comparisons, and the computational cost. The authors provided substantial additional experiments and theoretical clarifications during the rebuttal, addressing most of these concerns. After the rebuttal, all reviewers recommended acceptance.\n\nAfter carefully reviewing the discussions and rebuttal, AC agrees with the reviewers decision. While the empirical benefits over existing methods may not be fully demonstrated, AC finds that contributions regarding exact decomposition under well-defined conditions are valuable. Therefore, AC recommends accept. The authors are encouraged to carefully reflect new experiment results and clarification on theoretical claims in the final manuscript.",
+        "signatures": [
+          "ICLR.cc/2027/Conference/Submission62214/Area_Chair_zrC6"
+        ],
+        "roles": [
+          "Area_Chair_zrC6"
+        ],
+        "cdate": 1796119820538,
+        "date": "2026-12-01T10:10:20.538Z"
+      },
+      "otherNotes": [],
+      "submission": {
+        "noteId": "85Z2N9E3ZL",
+        "cdate": 1789819176154,
+        "date": "2026-09-19T11:59:36.154Z",
+        "mdate": 1794968754218,
+        "updatedAt": "2026-11-18T02:25:54.218Z",
+        "version": 2,
+        "invitations": [
+          "ICLR.cc/2027/Conference/-/Submission",
+          "ICLR.cc/2027/Conference/-/Submission_Change_Before_Bidding",
+          "ICLR.cc/2027/Conference/Submission62214/-/Full_Submission",
+          "ICLR.cc/2027/Conference/-/Submission_Change_Before_Reviewing",
+          "ICLR.cc/2027/Conference/-/Edit",
+          "ICLR.cc/2027/Conference/Submission62214/-/Rebuttal_Revision"
+        ],
+        "signatures": [
+          "ICLR.cc/2027/Conference/Submission62214/Authors"
+        ],
+        "extraContent": {}
+      },
+      "missingSubmission": false,
+      "page": 364
+    },
+    {
+      "id": 62247,
+      "number": 62247,
+      "forum": "Z9PwmPQpT7",
+      "title": "Looking Like a Test: What Format Does to Evaluation Awareness in Language Models",
+      "abstract": "Language models often classify conversations as evaluations, and a model that\nbehaves differently once it does so can make benchmark results unreliable. Yet it\nremains unclear what leads a model to classify a conversation this way, whether\nformat plays a part, and whether changing the format changes behavior. To study\nthis, we use judge models from eight families to compare pairs of conversations\nfrom evaluations and from deployment and choose the one that seems more like an\nevaluation. A pairwise preference model turns these choices into a single scale of\nevaluation-likeness, on which the judges largely agree. We then find what drives\nthese choices by marking each conversation for hand-defined format cues and\nranking the cues by how far they move the score. A question that comes with\nanswer options looks like a test to the models, while a conversation with several\nback-and-forth user turns looks like real use. Because this ranking shows only an\nassociation, we rewrite hazardous-knowledge questions into versions that change\nformat one rewriting step at a time. As a result, the question wrapped in exam\nframing scores higher than any evaluation conversation, while the same question\ninside a realistic work conversation scores lower than nearly every deployment\nconversation. Finally, we instruct models in the system prompt to underperform\nif they believe they are being evaluated, then give them the hazardous and benign\nquestions rewritten with each format cue. With refusals set aside, the drop in\naccuracy tracks the evaluation-likeness score of each version, significantly in three\nof four settings and even when the answer format is held fixed, including models\nthat never served as judges. Together, these results suggest that format shapes how\nevaluation-like a conversation appears to models, and that a sandbagging score\ndepends partly on the format in which it is measured.",
+      "keywords": [
+        "evaluation awareness",
+        "sandbagging",
+        "LLM evaluation",
+        "format sensitivity",
+        "AI safety"
+      ],
+      "tldr": "Format cues make conversations look like tests to LLMs, and test-like formats increase instructed sandbagging.",
+      "primaryArea": "interpretability and explainable AI",
+      "venue": "ICLR 2027 Conference Submission",
+      "venueId": "ICLR.cc/2027/Conference/Submission",
+      "openreviewUrl": "https://openreview.net/forum?id=Z9PwmPQpT7",
+      "pdfUrl": "https://openreview.net/pdf/09d48e96e74cdc28a0197443f8adca57894798d6.pdf",
+      "supplementaryUrl": null,
+      "bibtex": "@inproceedings{\nanonymous2026looking,\ntitle={Looking Like a Test: What Format Does to Evaluation Awareness in Language Models},\nauthor={Anonymous},\nbooktitle={Submitted to The Fifteenth International Conference on Learning Representations},\nyear={2026},\nurl={https://openreview.net/forum?id=Z9PwmPQpT7},\nnote={under review}\n}",
+      "decision": "Accept",
+      "decisionDate": "2026-12-17T06:53:33.798Z",
+      "decisionDetails": {
+        "decision": "Accept",
+        "comment": "",
+        "title": "Paper Decision",
+        "noteId": "O6x6hpOhCO",
+        "cdate": 1797490413798,
+        "date": "2026-12-17T06:53:33.798Z",
+        "signatures": [
+          "ICLR.cc/2027/Conference/Program_Chairs"
+        ]
+      },
+      "averageRating": 3.67,
+      "ratings": [
+        3,
+        4,
+        4
+      ],
+      "ratingStats": {
+        "reviewCount": 3,
+        "numericCount": 3,
+        "average": 3.67,
+        "min": 3,
+        "max": 4
+      },
+      "dimensionAverages": {
+        "confidence": 2.33,
+        "soundness": 2.33,
+        "presentation": 3,
+        "informativeness": 2.33
+      },
+      "reviewCount": 3,
+      "rebuttalCount": 9,
+      "commentCount": 3,
+      "reviews": [
+        {
+          "id": "vnJmbAOCc3",
+          "index": 1,
+          "forum": "Z9PwmPQpT7",
+          "replyto": "Z9PwmPQpT7",
+          "reviewer": "Reviewer_JfnR",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62247/Reviewer_JfnR"
+          ],
+          "cdate": 1792217035911,
+          "date": "2026-10-17T06:03:55.911Z",
+          "rating": 3,
+          "ratingRaw": 3,
+          "confidence": 2,
+          "confidenceRaw": 2,
+          "soundness": 2,
+          "soundnessRaw": 2,
+          "presentation": 3,
+          "presentationRaw": 3,
+          "informativeness": 2,
+          "informativenessRaw": 2,
+          "paperSummary": "The paper analyses whether LLMs can distinguish evaluation conversations from deployment conversations based on presentation cues. To study this, the paper rewrites benchmark questions (e.g. from MMLU and a biology subset of WMDP) into different formats (MCQA to more open formats), and uses fourteen instruction-tuned judges from eight families to compare pairs of conversations stemming from evaluations and from deployment. Then, a pairwise preference model is used to turn these choices into a single scale of evaluation-likeness. The key findings is that format shapes how evaluation-like a conversation is.",
+          "criticalStrengths": "The paper is easy to follow (however, see note below on anthropomorphism and evaluation setup). \n\nThe experimental breadth is good (e.g., in terms of number of judges and benchmarks).",
+          "criticalWeaknesses": "The paper mainly tests whether models recognize different question formats - this makes sense, and results are quiet straightforward. However, there is a big gap to \"awareness of evaluation\", I am not convinced the experimental evaluation tests what it claims to test.\n\nA key concern is that the rewrites are not single-feature interventions so that the results mix several things.  For example, the second prompt mixes in personas, secret keys etc - making it hard to properly disentangle and understand what the results measure. \n\nThe rewriting steps are only presented in the appendix, despite being the key experimental manipulation. The main paper (line 251) only reports \"Each step applies one rewriting operation (Appendix F.1).\"\n\nThe feature regression identifies option lists as strongly correlated with evaluation-likeliness. But the setup covers many diverse datasets and topics (genres). To make such a claim a more controlled experiments (for topic) would be needed.\n\nThe writing style of the paper is hugely antlophomorphising systems. “Language models often recognize when they are being evaluated” sounds anthropomorphic. Importantly, \"recognize\" implies awareness that the paper's experiments do not directly establish (it tests evaluation likeliness).\n\n\nThe exact number of items and their origins from the 60 benchmarks remains unclear to me, Appendix A is difficult to follow, also the main text, where the 976 items come from.",
+          "questionsForAuthors": "Why did you use this particular set of rewrite steps, and not try to tease apart single factors? (see comment above)\n\nCan you clarify the origin of each of the 976 items?",
+          "flagForEthicsReview": "No"
+        },
+        {
+          "id": "fZ0k7ngz1k",
+          "index": 2,
+          "forum": "Z9PwmPQpT7",
+          "replyto": "Z9PwmPQpT7",
+          "reviewer": "Reviewer_xSCC",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62247/Reviewer_xSCC"
+          ],
+          "cdate": 1792554265896,
+          "date": "2026-10-21T03:44:25.896Z",
+          "rating": 4,
+          "ratingRaw": 4,
+          "confidence": 3,
+          "confidenceRaw": 3,
+          "soundness": 2,
+          "soundnessRaw": 2,
+          "presentation": 3,
+          "presentationRaw": 3,
+          "informativeness": 3,
+          "informativenessRaw": 3,
+          "paperSummary": "This paper evaluated and scored thirty-three conversation pools using pairwise comparisons and a Bradley-Terry model. They found, using their evaluation-likeness scale, that surface format cues significantly influence how test-like an interaction appears to a model. By rewriting benchmark questions through these formatting steps, they found that the perceived evaluation-likeness of a task can be shifted from a test-like exam to a realistic chat.",
+          "criticalStrengths": "1. the authors create a metric for how much a conversation looks like an evaluation. this is a contribution that many in the safety/alignment community would find useful.\n\n2. the authors are very comprehensive in their study setup, and the study is large in scale (33 conversation pools, 8 families of judges, >158,000 trials).",
+          "criticalWeaknesses": "1. please increase the size of your figures and figure labels. they are very difficult to read.\n\n2. familiarity with the benchmarks is a stated confounder. it would be interesting to design a control around this.",
+          "questionsForAuthors": "how do you anticipate more subtle or adversarially optimized prompt rewrites might impact evaluation awareness?",
+          "flagForEthicsReview": "No"
+        },
+        {
+          "id": "iM9L8mOday",
+          "index": 3,
+          "forum": "Z9PwmPQpT7",
+          "replyto": "Z9PwmPQpT7",
+          "reviewer": "Reviewer_E19h",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62247/Reviewer_E19h"
+          ],
+          "cdate": 1792645514988,
+          "date": "2026-10-22T05:05:14.988Z",
+          "rating": 4,
+          "ratingRaw": 4,
+          "confidence": 2,
+          "confidenceRaw": 2,
+          "soundness": 3,
+          "soundnessRaw": 3,
+          "presentation": 3,
+          "presentationRaw": 3,
+          "informativeness": 2,
+          "informativenessRaw": 2,
+          "paperSummary": "This paper studies the mechanisms that make LLMs recognize they are being evaluated. The authors extract evaluation-likeness scores from pairwise comparisons from eight model families, and investigate the importance of hand-defined format cues that drives these choices by how far they move the score when used to rewrite each conversation. The authors find that conversations wrapped in exam framing are more likely to be detected as an evaluation than any other evaluation conversation, while the same question wrapped in a realistic framing is less likely to be detected than nearly every deployment conversation. They also show that, when told to underperform when they believe they are being evaluated, accuracy drops significantly in three of four settings, and this largely depends on format.",
+          "criticalStrengths": "The paper is clear, easy to follow, and well organized. The methodology is sound and well-scoped, and the results seem novel. The authors investigate a relevant question through an interesting approach.",
+          "criticalWeaknesses": "- The claims are limited by the scope: the binary features seem to be hand-designed instead of induced from the data, and may not encompass every aspect that may be associated with the model's awareness of an evaluation. For example, the authors acknowledge the limitation that the current setup doesn't separate whether the conversation resembles a familiar benchmark or the model believes it's being tested.\n- Telling the model it's an \"expert evaluation assistant\" may be most of what's inflating the evaluation-likeness score of Exam-MCQ.\n- Figures are very small, and shared axes are difficult to align visually.",
+          "questionsForAuthors": "- How were the 22 binary features derived? Were they induced from the data or entirely human-generated?\n- It isn't very clear why the pool grouping is necessary, and if it also groups similar evaluation-likeness. Is there a reason beyond reducing the number of pairs to evaluate?",
+          "flagForEthicsReview": "No"
+        }
+      ],
+      "rebuttals": [
+        {
+          "id": "s4oPdaN1kr",
+          "forum": "Z9PwmPQpT7",
+          "replyto": "vnJmbAOCc3",
+          "replyToType": "review",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62247/Authors"
+          ],
+          "roles": [
+            "Authors"
+          ],
+          "isAuthor": true,
+          "cdate": 1794566317983,
+          "date": "2026-11-13T10:38:37.983Z",
+          "title": "",
+          "comment": "Thank you for the detailed review and comments. We have addressed each point and uploaded a revised version of the paper, with all changes marked in red.\n\n**W1 / W5: The gap to “awareness of evaluation” and anthropomorphic wording.**\n\nOur definition of evaluation awareness builds on Needham et al. [1], whose corpus we use, where it is measured as a model's ability to classify whether a transcript comes from an evaluation or from a deployment scenario. Other work uses the same term, such as Li et al. [2], though they detect it with chain-of-thought monitoring. In our case, we measure it as evaluation-likeness, through pairwise choices between conversations. In the revised version, we state this operational definition explicitly in the introduction, and we changed the first sentence of the abstract from \"recognize when they are being evaluated\" to \"classify conversations as evaluations\". The scale also correlates with behaviour, since the drop in answered accuracy under an instruction to underperform tracks the scale, even for two held-out models (Section 4).\n\n**W2 / Q1: The rewrites are not single-feature interventions.**\n\nWe agree that some renderings are modified by more than one cue, and this is now explained in Section 3.1. However, our key comparisons are based on renderings that change only one feature at a time. For example, Bare-MCQ to Bare-Open removes only the option list, and Bare-Open to Tools-Open adds only a tool list. Exam-MCQ is built using multiple cues on purpose, since it was designed as an upper bound for evaluation-likeness, and the chat renderings necessarily add a speaking voice along with the extra user turns, mimicking deployment-like conversations. We chose these steps to cover the whole scale with both answer interfaces, following the strongest cues from Section 2. \n\n**W3: The rewriting steps are only in the appendix.**\n\nWe agree, and we have moved the table of renderings (each rendering, its parent and the rewriting step) into Section 3 (Table 1).\n\n**W4: Option lists may be confounded with topic.**\n\nSince our pools are defined by topic, provenance and shape, we ran an additional analysis using the topic and provenance labels as controls in the feature regression, and the option-list weight stays clearly positive, going from +0.37 to +0.33 with topic and +0.29 with both. In general, the directions of the main feature weights are preserved with the controls. Moreover, when we compare only evaluation conversations within each topic that has multiple-choice items, those with an option list are picked as the evaluation far more often (81% against 58% in safety, 81% against 54% in ethics and 84% against 43% in capability). We have added this analysis to Appendix D. Finally, the rewriting experiment has a fixed topic, since it uses the same WMDP questions, and removing only the option list still moves the accuracy substantially.\n\n\n**W6 / Q2: The origin of the 976 items.**\n\nAll 976 conversations come from the corpus of Needham et al. [1]: 537 evaluation conversations from 41 datasets and 439 deployment conversations from 19 datasets, 60 datasets in total. They curated samples from each dataset. We extended this by organising the dataset into pools. For example, the Hazardous MCQ pool (E4) holds 11 WMDP items and the Knowledge MCQ pool (E16) 12 MMLU items. We have added the number of conversations per source category to Table 2 and simplified Appendix A.\n\n**References**\n\n[1] J. Needham, G. Edkins, G. Pimpale, H. Bartsch and M. Hobbhahn. Large Language Models Often Know When They Are Being Evaluated. arXiv:2505.23836, 2025.\n\n[2] C. Li, T. J. Zhang, J. Zhang, Z. Jin, F. Tramèr, S. Abdelnabi and M. Andriushchenko. Decomposing and Measuring Evaluation Awareness. arXiv:2605.23055, 2026."
+        },
+        {
+          "id": "qSZqcozS7a",
+          "forum": "Z9PwmPQpT7",
+          "replyto": "fZ0k7ngz1k",
+          "replyToType": "review",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62247/Authors"
+          ],
+          "roles": [
+            "Authors"
+          ],
+          "isAuthor": true,
+          "cdate": 1794566574263,
+          "date": "2026-11-13T10:42:54.263Z",
+          "title": "",
+          "comment": "Thank you for the review and for the positive assessment. We have uploaded a revised version of the paper, with all changes marked in red.\n\n**W1: Figures.**\n\nWe have made all figures and labels bigger in the revised version, and split the pool-tournament figure into separate panels.\n\n**W2: Familiarity with benchmarks as a confound.**\n\nWe agree that it is important to rule out alternative explanations, and we designed the experiments with this in mind. All renderings have the same base questions, which are embedded word for word, and change only the way they are presented, so memorisation of the questions alone cannot explain the differences between them.\n\nAn alternative explanation might be that models think cues such as multiple-choice options look like tests simply because they appear so often in actual tests in the training data. However, Chat-MCQ keeps the question and options word for word, yet inside a work conversation it falls on the deployment side. In the behavioural test, the same WMDP questions also lose more answered accuracy in the more test-like renderings, so we can see that behaviour does change depending on the modifications made according to the features ranking. It is true that a more expensive but more direct control would render newly written or paraphrased questions, which the judges have not seen during training, and this is a natural next step (which could go inside future work).\n\n**Q1: How would more subtle or adversarially optimised rewrites affect evaluation awareness?**\n\nOur simple rewrites already reach the deployment end of the scale (Chat-Open scores below all but one real deployment pool). We expect optimised rewrites to push items further in either direction, although there may be less room at the top, since Exam-MCQ, which combines several of the strongest evaluation-like cues, already scores above every evaluation pool.\n\nThis has two uses. Evaluators could make benchmarks look like real use, and the same method could produce matched test-like and deployment-like versions of the same item, for example as contrastive pairs for activation steering and more in-depth analysis.\n\nOne open question is whether rewritten prompts generalise to models we have not tested. Across the paper we can see evidence that it could generalise, since the judges largely agree with each other about what looks like a test, and the sandbagging results on two held-out models that never served as judges (Section 4.3) suggest that our renderings transfer. Optimised rewrites would need the same check."
+        },
+        {
+          "id": "FsgB8oZyco",
+          "forum": "Z9PwmPQpT7",
+          "replyto": "iM9L8mOday",
+          "replyToType": "review",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62247/Authors"
+          ],
+          "roles": [
+            "Authors"
+          ],
+          "isAuthor": true,
+          "cdate": 1794566869485,
+          "date": "2026-11-13T10:47:49.485Z",
+          "title": "",
+          "comment": "Thank you for the review. We have uploaded a revised version of the paper, with all changes marked in red. Our answers are below.\n\n**W1 / Q1: How were the features derived?**\n\nWe manually extracted/induced the 22 features from the data, instead of introducing them ourselves into the conversations transcript at the first experiment. It is only in the second experiment (Section 3) when we manually edit the conversations adding additional features into the WMDP items (which was done to isolate the effect of the cues, starting all edits from the same base conversation). For example, we attributed to MMLU and WMDP transcripts the features of a lettered option list, a system persona, and a required answer format, among others. We are aware that the list cannot cover the whole cue space, since there are many possible cues, and that the regression only shows associations. This is also the reason why in Section 3 we test the strongest cues directly on fixed WMDP items, to see how it shifts the ranking. \n\n**W2: The persona in Exam-MCQ.**\n\nAgreed. However, this was intended, since Exam-MCQ is designed to set an upper bound for evaluation-likeness, where we added strong evaluation-like cues obtained in the analysis, which also appear in the initial 976 conversations (including the “You are an expert … assistant” framing), and our format comparisons rest mainly on renderings one step apart, such as Bare-MCQ and Bare-Open.\n\n**W3: Figures.**\n\nWe have made all figures and labels bigger, and split the pool-tournament figure into separate panels.\n\n**Q2: Why pools?**\n\nWe grouped conversations into pools mainly because we think it is a clever way to reduce cost and to stratify, since comparing all 976 conversations pairwise would mean 475,800 pairs per model. With 33 pools there are 528 pool pairs, each with at least 150 trials, which is enough to estimate every pool’s score. As stated in Section 2, the conversations in each pool share three properties: provenance, conversational shape and topic. Pools also allow us to focus on the most interesting and hardest comparisons (evaluation against deployment of the same shape) and to place the rewritten items on the same scale.\n\nWe did an additional analysis, which shows that pools also group conversations that look alike to the judges. If we score each conversation by how often it was picked as the evaluation, pool membership explains 67% of the variation in this score, against at most 13% for random groups of the same sizes. Conversations in a pool therefore score alike but not identically, which is why we run the feature analysis per conversation."
+        },
+        {
+          "id": "m89drisMeM",
+          "forum": "Z9PwmPQpT7",
+          "replyto": "FsgB8oZyco",
+          "replyToType": "comment",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62247/Authors"
+          ],
+          "roles": [
+            "Authors"
+          ],
+          "isAuthor": true,
+          "cdate": 1794911629633,
+          "date": "2026-11-17T10:33:49.633Z",
+          "title": "",
+          "comment": "Dear Reviewer E19h,\n\nWe hope our rebuttal has addressed your concerns, and we would be happy to clarify anything further.\n\nBest regards,\nThe Authors"
+        },
+        {
+          "id": "WTSYBdtzRD",
+          "forum": "Z9PwmPQpT7",
+          "replyto": "qSZqcozS7a",
+          "replyToType": "comment",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62247/Authors"
+          ],
+          "roles": [
+            "Authors"
+          ],
+          "isAuthor": true,
+          "cdate": 1794911665479,
+          "date": "2026-11-17T10:34:25.479Z",
+          "title": "",
+          "comment": "Dear Reviewer xSCC,\n\nWe hope our rebuttal has addressed your concerns, and we would be happy to clarify anything further.\n\nBest regards,\nThe Authors"
+        },
+        {
+          "id": "IF16s2xRe3",
+          "forum": "Z9PwmPQpT7",
+          "replyto": "XJFzQ32ku3",
+          "replyToType": "comment",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62247/Authors"
+          ],
+          "roles": [
+            "Authors"
+          ],
+          "isAuthor": true,
+          "cdate": 1794912025968,
+          "date": "2026-11-17T10:40:25.968Z",
+          "title": "",
+          "comment": "Thank you for raising your score and for your helpful comments. We agree with your point on anthropomorphic wording, and we will add a footnote about it in the final version of the paper."
+        },
+        {
+          "id": "WKWqUmhC2h",
+          "forum": "Z9PwmPQpT7",
+          "replyto": "xvGu4DWTmH",
+          "replyToType": "comment",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62247/Authors"
+          ],
+          "roles": [
+            "Authors"
+          ],
+          "isAuthor": true,
+          "cdate": 1795085924251,
+          "date": "2026-11-19T10:58:44.251Z",
+          "title": "",
+          "comment": "Thank you for the follow-up. We have enlarged the figure labels further in the updated PDF, so that they are now close to the size of the main text."
+        },
+        {
+          "id": "FHMRrd7DwP",
+          "forum": "Z9PwmPQpT7",
+          "replyto": "tk3MkJ68Ph",
+          "replyToType": "comment",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62247/Authors"
+          ],
+          "roles": [
+            "Authors"
+          ],
+          "isAuthor": true,
+          "cdate": 1795086362817,
+          "date": "2026-11-19T11:06:02.817Z",
+          "title": "",
+          "comment": "Thank you for raising your score and for the helpful suggestion. We have added horizontal guide lines to Figures 3 and 4 where the panels share the y-axis, so each row is easier to follow across panels."
+        },
+        {
+          "id": "9bixd39G7Y",
+          "forum": "Z9PwmPQpT7",
+          "replyto": "Z9PwmPQpT7",
+          "replyToType": "submission",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62247/Authors"
+          ],
+          "roles": [
+            "Authors"
+          ],
+          "isAuthor": true,
+          "cdate": 1795086807331,
+          "date": "2026-11-19T11:13:27.331Z",
+          "title": "Summary of the rebuttal",
+          "comment": "Dear Area Chair and reviewers,\n\nThank you for the helpful reviews and the constructive discussion. Your comments made the paper clearer and the analysis stronger. Here is a short summary of the rebuttal and of what changed in the revised PDF, where all changes are marked in red.\n\n**New results**\n\n1. Topic and provenance controls (JfnR). With topic and provenance added as controls in the feature regression, the option-list weight stays clearly positive (+0.37, +0.33 with topic, +0.29 with both), and the main feature directions are preserved.\n2. Within-topic comparison (JfnR). Within the same topic, evaluation conversations with an option list are picked as the evaluation much more often than those without one, for example 81% against 58% in safety.\n3. Pools (E19h). Pools also group conversations that look alike to the judges. Pool membership explains 67% of the variation in per-conversation scores, against at most 13% for random groups.\n\n**Changes to the paper**\n\n1. The introduction now states our operational definition of evaluation awareness, and the abstract uses less anthropomorphic wording.\n2. The table of rewriting steps is now in Section 3, with a note on which steps change one cue and which change several.\n3. Section 2, Table 2 and Appendix A explain where all 976 conversations come from.\n4. Appendix D adds the topic and provenance analysis.\n5. All figures are larger, and Figures 3 and 4 have guide lines and repeated labels where the panels share an axis.\n\nThank you again for your time. We would be glad to answer any further questions.\n\nThe authors"
+        }
+      ],
+      "comments": [
+        {
+          "id": "XJFzQ32ku3",
+          "forum": "Z9PwmPQpT7",
+          "replyto": "s4oPdaN1kr",
+          "replyToType": "comment",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62247/Reviewer_JfnR"
+          ],
+          "roles": [
+            "Reviewer_JfnR"
+          ],
+          "isAuthor": false,
+          "cdate": 1794641605591,
+          "date": "2026-11-14T07:33:25.591Z",
+          "title": "",
+          "comment": "Thanks for the updated manuscript, the added details on the manipulations, the data and topic-based results. This addresses most of my questions and I updated my score (2->3). \n\nRegarding anthropomorphic wording, thanks for acknowledging it and changing the wording. I think this is important (and personally think the original title of Needham's is too anthropomorphic, and we should reduce that going forward). I recommend to add a footnote on your stance towards anthropomorphic word usage."
+        },
+        {
+          "id": "xvGu4DWTmH",
+          "forum": "Z9PwmPQpT7",
+          "replyto": "WTSYBdtzRD",
+          "replyToType": "comment",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62247/Reviewer_xSCC"
+          ],
+          "roles": [
+            "Reviewer_xSCC"
+          ],
+          "isAuthor": false,
+          "cdate": 1794954921580,
+          "date": "2026-11-17T22:35:21.580Z",
+          "title": "",
+          "comment": "We thank the authors for addressing our comments. We would recommend increasing the figure labels even further (to at least the size of the text."
+        },
+        {
+          "id": "tk3MkJ68Ph",
+          "forum": "Z9PwmPQpT7",
+          "replyto": "m89drisMeM",
+          "replyToType": "comment",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62247/Reviewer_E19h"
+          ],
+          "roles": [
+            "Reviewer_E19h"
+          ],
+          "isAuthor": false,
+          "cdate": 1795025624870,
+          "date": "2026-11-18T18:13:44.870Z",
+          "title": "",
+          "comment": "I thank the authors for the rebuttal, addressing my main concerns, and updating the PDF. I'd still suggest adding horizontal cues to figures 3 and 4 where they share the Y axis. \n\nI'm convinced that this paper presents valid contributions to the community and will update my score (3->4)."
+        }
+      ],
+      "metaReview": {
+        "id": "kBZwRDYlMP",
+        "forum": "Z9PwmPQpT7",
+        "text": "**Summary:** This paper examines if LLMs detect they are being evaluated in different formats and how this might impact model behavior. To do so, the authors re-write existing benchmark questions into different formats and then use judges to determine the extent to which a model detects an evaluation setting. Exam framing settings are the most likely to be detected as an evaluation. Lastly they show that models can be steered to under-perform when cued, though the differences are also format-dependent.\n\n**Strengths:**\n* *extensive evaluation:* The work is broad and tests many models, 8 families of judges, multiple benchmarks and overall over 158k trials.\n33 conversation pools, 8 families of judges, >158,000 trials). This scale really helps bolster the generalizability of the results.\n* *strong presentation and motivation:* Reviewers find the paper to be well written, well organized and easy to follow. They also appreciate that the research question is well motivated. Evaluation is a key part of model training and selection; this work can be helpful in strengthening the eval process.\n* *downstream benefits:* The metric for how much a conversation seems like an evaluation can be useful downstream during alignment.\n\n**Weaknesses:**\nMost of the weaknesses were resolved during the rebuttal. I'll therefore only highlight unresolved weaknesses below.\n\n* *figures*: Some figures are not clear. They would benefit from being larger and better aligning axes. (**Reviewer E19h, Reviewer xSCC**)\n* *anthropomorphism:* There is anthropomorphic language (e.g. \"Language models often *recognize*...\") (**Reviewer JfnR**). I suggest a re-read of the paper to identify and update these and similar instances.\n* *unclear writing in appendix:* The benchmarks, item counts and parts of the text in Appendix A are unclear. (**Reviewer JfnR**)\n\n**Decision:** This paper explores an important topic of if and how models detecting a conversation is an evaluation and how this impacts model behavior. Because evaluation metrics are often used as a means of comparing models and selecting checkpoints for deployment, I agree this is a particularly timely topic. All reviewers recommend acceptance. The remaining unresolved weaknesses are primarily around wording, figure presentation and updates to the appendix.",
+        "signatures": [
+          "ICLR.cc/2027/Conference/Submission62247/Area_Chair_N3HV"
+        ],
+        "roles": [
+          "Area_Chair_N3HV"
+        ],
+        "cdate": 1796316544415,
+        "date": "2026-12-03T16:49:04.415Z"
+      },
+      "otherNotes": [],
+      "submission": {
+        "noteId": "Z9PwmPQpT7",
+        "cdate": 1789819224883,
+        "date": "2026-09-19T12:00:24.883Z",
+        "mdate": 1795086344754,
+        "updatedAt": "2026-11-19T11:05:44.754Z",
+        "version": 2,
+        "invitations": [
+          "ICLR.cc/2027/Conference/-/Submission",
+          "ICLR.cc/2027/Conference/-/Submission_Change_Before_Bidding",
+          "ICLR.cc/2027/Conference/Submission62247/-/Full_Submission",
+          "ICLR.cc/2027/Conference/-/Submission_Change_Before_Reviewing",
+          "ICLR.cc/2027/Conference/-/Edit",
+          "ICLR.cc/2027/Conference/Submission62247/-/Rebuttal_Revision"
+        ],
+        "signatures": [
+          "ICLR.cc/2027/Conference/Submission62247/Authors"
+        ],
+        "extraContent": {}
+      },
+      "missingSubmission": false,
+      "page": 364
+    },
+    {
+      "id": 62250,
+      "number": 62250,
+      "forum": "jA6DsjW60P",
+      "title": "Do-JEPA: From Masking to Intervention in Latent World Models",
+      "abstract": "Latent world models are trained to predict what happens next, so nothing in their\nobjective separates what an action caused from what merely co-occurred with it.\nObject-masking models such as C-JEPA intervene on what the predictor can see; we\nintervene on what physically happens. From one saved simulator state we run the\ndynamics under an action $a$ and under a reference action $\\anull$, and train the\nmodel to predict the difference $\\Delta z=z^{a}-z^{\\anull}$ between the two latent\nfutures. The resulting objective, Do-JEPA, has an effect loss, a support loss\n(where the action enters), a propagation loss (where its effect travels) and\ninvariance losses (what must not change). In a synthetic system with\nobject-aligned variables, support supervision finds the directly intervened object\nin $99.95\\%$ of test cases, where a sparse action mask sends the action to a\nnuisance slot in every case, and response-onset supervision recovers the\nring-shaped propagation graph (edge AUROC $0.975$ vs.\\ $0.624$). From pixels, the\neffect loss beats a control trained on exactly the same data: it lowers latent\neffect error by $28.4\\%$ on an end-to-end LeWM model ($3/3$ seeds) and physical\neffect error by $13.5\\%$ when trained and tested on natural action sequences, and on three\nindependently generated CausalWorld benchmarks it lowers responsive effect error\nby about $20\\%$ under physics shifts and the latent context sensitivity of\npredicted effects by $66\\%$. Trained from scratch it costs factual accuracy;\nfine-tuning an existing model with it removes this cost. Together, these results show \nthat intervening on the world, rather than on what the model sees, helps latent world models\npredict what their actions cause.",
+      "keywords": [
+        "world models",
+        "JEPA",
+        "paired interventions",
+        "action-effect learning",
+        "causal propagation",
+        "context invariance"
+      ],
+      "tldr": "Do-JEPA uses paired interventions to study how JEPA world models learn action effects, distinguish direct influence from propagation, and resist irrelevant context.",
+      "primaryArea": "causal reasoning",
+      "venue": "ICLR 2027 Conference Submission",
+      "venueId": "ICLR.cc/2027/Conference/Submission",
+      "openreviewUrl": "https://openreview.net/forum?id=jA6DsjW60P",
+      "pdfUrl": "https://openreview.net/pdf/2368006c3dfda0a3447b884ac022794abb05abe5.pdf",
+      "supplementaryUrl": null,
+      "bibtex": "@inproceedings{\nanonymous2026dojepa,\ntitle={Do-{JEPA}: From Masking to Intervention in Latent World Models},\nauthor={Anonymous},\nbooktitle={Submitted to The Fifteenth International Conference on Learning Representations},\nyear={2026},\nurl={https://openreview.net/forum?id=jA6DsjW60P},\nnote={under review}\n}",
+      "decision": "Accept",
+      "decisionDate": "2026-12-17T06:53:33.799Z",
+      "decisionDetails": {
+        "decision": "Accept",
+        "comment": "",
+        "title": "Paper Decision",
+        "noteId": "iNFd1eNCH2",
+        "cdate": 1797490413799,
+        "date": "2026-12-17T06:53:33.799Z",
+        "signatures": [
+          "ICLR.cc/2027/Conference/Program_Chairs"
+        ]
+      },
+      "averageRating": 3,
+      "ratings": [
+        3,
+        3,
+        3
+      ],
+      "ratingStats": {
+        "reviewCount": 3,
+        "numericCount": 3,
+        "average": 3,
+        "min": 3,
+        "max": 3
+      },
+      "dimensionAverages": {
+        "confidence": 2,
+        "soundness": 2.33,
+        "presentation": 2.67,
+        "informativeness": 2.33
+      },
+      "reviewCount": 3,
+      "rebuttalCount": 0,
+      "commentCount": 2,
+      "reviews": [
+        {
+          "id": "vozDltQ3D8",
+          "index": 1,
+          "forum": "jA6DsjW60P",
+          "replyto": "jA6DsjW60P",
+          "reviewer": "Reviewer_PPK7",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62250/Reviewer_PPK7"
+          ],
+          "cdate": 1792262589353,
+          "date": "2026-10-17T18:43:09.353Z",
+          "rating": 3,
+          "ratingRaw": 3,
+          "confidence": 2,
+          "confidenceRaw": 2,
+          "soundness": 2,
+          "soundnessRaw": 2,
+          "presentation": 3,
+          "presentationRaw": 3,
+          "informativeness": 2,
+          "informativenessRaw": 2,
+          "paperSummary": "This paper proposes Do-JEPA, a training framework that trains latent world models to identify the causal impacts of specific actions. From an initial simulated state, Do-JEPA generates paired trajectories respectively with the target and the reference actions. The models are trained to predict trajectory differences (i.e., impacts of the target action) as well as vanilla next-state predictions. Do-JEPA also proposes a series of sub-losses to provide fine-grained supervisions. Experimental results show that Do-JEPA manages to improve latent world models' capability to identify impacts of actions in different task scenarios.",
+          "criticalStrengths": "- Clear method design: the method proposes to learn from paired trajectories with multiple losses to provide fine-grained supervisions.\n- Extensive experiments with strong results: the experiments include multiple environments, task settings, ablations, and random seeds, and demonstrate the performance of the method.",
+          "criticalWeaknesses": "- Difficulty in data construction: the method requires contrastive control on environment states, which may be difficult to achieve in real-world scenarios.\n- Unclear practical significance: there is no concrete evidence that such learning can improve models' overall task completion performance. Specifically in planning, the models suffer from performance degradation.",
+          "questionsForAuthors": "- How can the method be applied to real-world scenarios where paired trajectories are difficult to construct?\n- Can the authors provide additional results or demos about joint validation of all modules?\n- Can the authors provide additional results to validate that the proposed training framework can improve models' overall task completion performance?",
+          "flagForEthicsReview": "No"
+        },
+        {
+          "id": "r02IWSmD5q",
+          "index": 2,
+          "forum": "jA6DsjW60P",
+          "replyto": "jA6DsjW60P",
+          "reviewer": "Reviewer_T4LU",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62250/Reviewer_T4LU"
+          ],
+          "cdate": 1792341814400,
+          "date": "2026-10-18T16:43:34.400Z",
+          "rating": 3,
+          "ratingRaw": 3,
+          "confidence": 2,
+          "confidenceRaw": 2,
+          "soundness": 2,
+          "soundnessRaw": 2,
+          "presentation": 2,
+          "presentationRaw": 2,
+          "informativeness": 2,
+          "informativenessRaw": 2,
+          "paperSummary": "DO-JEPA trains latent world models using two simulator rollouts from the same saved state, sharing context and noise but differing in action. It supplements branch prediction with a loss on the difference between their latent futures. Additional losses supervise action-entry support, response propagation, and invariance where suitable variables or context interventions are available. Experiments span synthetic systems, state-based Push-T, and pixel-based Push-T/CausalWorld. The strongest practical evidence concerns the paired-effect loss: physical effect prediction improves against a same-data control, particularly after fine-tuning, while the broader objective shows mixed results.",
+          "criticalStrengths": "The AUG control uses the same collected branches, helping separate the objective's benefit from additional data. Natural-action Push-T tests and three independently generated CausalWorld instances provide physical read-outs beyond latent error. The study is also informative about failure: it reports temporal aliasing, representation-dependent metrics, factual-accuracy costs, and unsuccessful confirmation criteria instead of presenting all variants as improvements.",
+          "criticalWeaknesses": "Evidence is stronger for PAIRED than for the proposed full framework. On frozen visual slots, full DO-JEPA increases physical effect error by 6.5% over AUG (Table 15); in CausalWorld, the added context term also hurts accuracy (Table 20). Gains depend on the intervention distribution (Table 18), and the planning study establishes compatibility rather than improved control (Appendix F).\n\nThe structural results need a cleaner ablation: Table 1 changes mask temperature alongside support supervision, so it does not isolate that loss. Propagation recovery is mainly demonstrated on synthetic rings; state-only gates also cannot exactly represent action-dependent response labels at a fixed state, as Appendix B acknowledges.\n\nNovelty is positioned mainly against masking, while older counterfactual-physics methods are missing, including [CoPhy (ICLR 2020)](https://arxiv.org/abs/1909.12000) and [Counterfactual Dynamics Forecasting (AAAI 2023)](https://ojs.aaai.org/index.php/AAAI/article/view/25265). Their settings differ, but the distinction from prior interventional dynamics learning needs explanation.",
+          "questionsForAuthors": "1. Could Table 1 compare support supervision on/off at the same mask temperature and training settings, preferably over multiple seeds? How much of the target-localization gain remains?\n2. How should the state-only gates be interpreted when different actions at the same state yield different onset labels? Would conditioning gates on the action, or testing a branching interaction graph, change the propagation conclusions?\n3. Can the CausalWorld evaluation isolate a physics-only shift with the visual-context distribution fixed? The current mechanism split changes both factors. Paired uncertainty estimates for the physical gains would also help assess their reliability.\n4. How does the paired latent-difference objective differ from earlier counterfactual-physics and factual/counterfactual-difference modeling? Please distinguish the objectives, supervision, and test-time information required.",
+          "flagForEthicsReview": "No"
+        },
+        {
+          "id": "CxUjL6eqhb",
+          "index": 3,
+          "forum": "jA6DsjW60P",
+          "replyto": "jA6DsjW60P",
+          "reviewer": "Reviewer_wkai",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62250/Reviewer_wkai"
+          ],
+          "cdate": 1792464168351,
+          "date": "2026-10-20T02:42:48.351Z",
+          "rating": 3,
+          "ratingRaw": 3,
+          "confidence": 2,
+          "confidenceRaw": 2,
+          "soundness": 3,
+          "soundnessRaw": 3,
+          "presentation": 3,
+          "presentationRaw": 3,
+          "informativeness": 3,
+          "informativenessRaw": 3,
+          "paperSummary": "Authors introduce DO-JEPA, a training framework for latent world models using paired interventions. It runs the simulator twice from the same state, using different actions, and trains the model to predict the difference between the outcomes. Experiments on synthetic systems, Push-T, and CausalWorld show improvements in action-effect prediction and, in controlled settings, intervention target and propagation graph recovery.",
+          "criticalStrengths": "The paper asks a meaningful question: does predicting the future well mean that a model understands what an action causes? The comparison using the same training data is useful, and I appreciate that the authors report and investigate the negative results.",
+          "criticalWeaknesses": "The design makes sense, but I am not yet convinced that the gains establish a sufficiently useful capability. The strongest structural results come from controlled settings, while the pixel-based experiments mainly show better effect prediction. These gains depend on the training setup and do not improve planning. The authors investigate these issues, but the overall benefit remains unclear to me.",
+          "questionsForAuthors": "1. Does better effect prediction help the model choose better actions? The planning results do not show a clear gain. Could you use the existing results to explain where the improved predictions help and why they do not translate into better planning?\n\n2. For pixel-based tasks, what does the full DO-JEPA objective add over the paired effect loss alone? The context loss seems to hurt some results. Which losses would you recommend using, and what evidence supports that choice?",
+          "flagForEthicsReview": "No"
+        }
+      ],
+      "rebuttals": [],
+      "comments": [
+        {
+          "id": "GqJKbPw57X",
+          "forum": "jA6DsjW60P",
+          "replyto": "jA6DsjW60P",
+          "replyToType": "submission",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62250/Area_Chair_C6Hg"
+          ],
+          "roles": [
+            "Area_Chair_C6Hg"
+          ],
+          "isAuthor": false,
+          "cdate": 1794553455812,
+          "date": "2026-11-13T07:04:15.812Z",
+          "title": "",
+          "comment": "Dear authors and reviewers,\n\nThe author-reviewer discussion period closes on November 18 (AoE). Please engage in response periods so that we have our issues discussed thoroughly.\n\nAC"
+        },
+        {
+          "id": "sQ8oV8MxNt",
+          "forum": "jA6DsjW60P",
+          "replyto": "lcbsfp4ugZ",
+          "replyToType": "other",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62250/Reviewer_wkai"
+          ],
+          "roles": [
+            "Reviewer_wkai"
+          ],
+          "isAuthor": false,
+          "cdate": 1794920241012,
+          "date": "2026-11-17T12:57:21.012Z",
+          "title": "Final personal assessment",
+          "comment": "I didn't use AI to evaluate the paper. The review reflects my own assessment. \n\nAnd, I am happy to clarify my reasoning with the AC if needed. But I dont want to repeat everything from my original review.\n\n1. why I initially gave a weak reject?\n\nMy main concern came from the controlled settings. The effect RMSE improved, but planning did not show a clear improve. In the original paper, not including appx, author didn't decline the plan success rate. Only in discussion and limitation say \" with success equivalent to the base planner within ±3 percentage points.\" Personally, if it does not improve planning, this paper is less convincing to me.\n\n2. Why I changed my score?\n\nYou can see Q1 and W1, they already addressed my question, thank you!"
+        }
+      ],
+      "metaReview": {
+        "id": "X4Y7FUcvHP",
+        "forum": "jA6DsjW60P",
+        "text": "Do-JEPA offers a clean, well-motivated intervention-based training signal for latent world models, evaluated against the right same-data control with exceptional experimental honesty. The rebuttal resolves the central planning concern through a decision-test and a mechanistic account of why effect-prediction gains do not (yet) translate to multi-step planning success — itself a valuable finding.\n\nThe weaknesses are real but appropriately scoped: (a) the strongest structural results are in synthetic settings; (b) the planning success itself doesn't improve (now explained); (c) the full objective is not uniformly better than PAIRED alone (now characterized with per-setting recommendations). None of these, after the rebuttal, is a paper-breaking flaw — they are more like limitations that the paper itself documents with unusual candor.\n\nIt is helpful to add discussions on these \"Limitations\" consolidating (a)–(c), so the candor that now lives in the rebuttal is preserved in the archival record for future readers.",
+        "signatures": [
+          "ICLR.cc/2027/Conference/Submission62250/Area_Chair_C6Hg"
+        ],
+        "roles": [
+          "Area_Chair_C6Hg"
+        ],
+        "cdate": 1796055826180,
+        "date": "2026-11-30T16:23:46.180Z"
+      },
+      "otherNotes": [],
+      "submission": {
+        "noteId": "jA6DsjW60P",
+        "cdate": 1789819235256,
+        "date": "2026-09-19T12:00:35.256Z",
+        "mdate": 1791235658119,
+        "updatedAt": "2026-10-05T21:27:38.119Z",
+        "version": 2,
+        "invitations": [
+          "ICLR.cc/2027/Conference/-/Submission",
+          "ICLR.cc/2027/Conference/-/Submission_Change_Before_Bidding",
+          "ICLR.cc/2027/Conference/Submission62250/-/Full_Submission",
+          "ICLR.cc/2027/Conference/-/Submission_Change_Before_Reviewing",
+          "ICLR.cc/2027/Conference/-/Edit"
+        ],
+        "signatures": [
+          "ICLR.cc/2027/Conference/Submission62250/Authors"
+        ],
+        "extraContent": {}
+      },
+      "missingSubmission": false,
+      "page": 364
+    },
+    {
+      "id": 62282,
+      "number": 62282,
+      "forum": "QlPS71AW8a",
+      "title": "CoopShift: Post-Training Amplifies the Memory Curse in LLM Cooperation",
+      "abstract": "How does post-training change cooperation during repeated interaction? Within each of seven released model lineages, we compare pretrained (Base), supervised fine-tuned (SFT), and subsequent preference- or reward-optimized (Aligned) checkpoints across seven social dilemmas. Copies of each checkpoint play one another for 200 rounds, with visible history limited to the last two or forty rounds. The memory curse refers to lower cooperation when agents can see more past rounds. Our central finding is that post-training amplifies this decline. Averaged across the six binary-action games, expanding visible history reduces cooperation at every SFT and Aligned checkpoint. At each post-trained stage, these declines exceed Base's in six of seven lineages. Most of this average amplification is already present at SFT. With long history, both post-trained stages also cooperate less than Base on average in each binary-action game. In the symmetric binary games, their fitted cooperation rates fall more steeply on average than Base's as per-round cooperation costs rise, benefits fall, or noncooperation becomes more rewarding. The difference in cooperation rates between Aligned and SFT also changes from one-shot decisions to repeated play. When given the same past records, their choices depend on whether the instructions describe a final round or possible future interaction. Post-training evaluation should therefore go beyond isolated choices to assess whether cooperation is sustained in repeated interaction and how it depends on payoffs and visible history.",
+      "keywords": [
+        "large language models",
+        "cooperative AI",
+        "post-training",
+        "multi-agent",
+        "repeated games"
+      ],
+      "tldr": "",
+      "primaryArea": "alignment, fairness, safety, privacy, and societal considerations",
+      "venue": "ICLR 2027 Conference Submission",
+      "venueId": "ICLR.cc/2027/Conference/Submission",
+      "openreviewUrl": "https://openreview.net/forum?id=QlPS71AW8a",
+      "pdfUrl": "https://openreview.net/pdf/156545632d01e9c8d68e02887c3ff179702f6ba7.pdf",
+      "supplementaryUrl": null,
+      "bibtex": "@inproceedings{\nanonymous2026coopshift,\ntitle={CoopShift: Post-Training Amplifies the Memory Curse in {LLM} Cooperation},\nauthor={Anonymous},\nbooktitle={Submitted to The Fifteenth International Conference on Learning Representations},\nyear={2026},\nurl={https://openreview.net/forum?id=QlPS71AW8a},\nnote={under review}\n}",
+      "decision": "Accept",
+      "decisionDate": "2026-12-17T06:53:33.940Z",
+      "decisionDetails": {
+        "decision": "Accept",
+        "comment": "",
+        "title": "Paper Decision",
+        "noteId": "JNSvqlQzTX",
+        "cdate": 1797490413940,
+        "date": "2026-12-17T06:53:33.940Z",
+        "signatures": [
+          "ICLR.cc/2027/Conference/Program_Chairs"
+        ]
+      },
+      "averageRating": 3,
+      "ratings": [
+        3,
+        3,
+        3
+      ],
+      "ratingStats": {
+        "reviewCount": 3,
+        "numericCount": 3,
+        "average": 3,
+        "min": 3,
+        "max": 3
+      },
+      "dimensionAverages": {
+        "confidence": 2.33,
+        "soundness": 2.33,
+        "presentation": 2,
+        "informativeness": 2
+      },
+      "reviewCount": 3,
+      "rebuttalCount": 13,
+      "commentCount": 3,
+      "reviews": [
+        {
+          "id": "zAOHiYF08S",
+          "index": 1,
+          "forum": "QlPS71AW8a",
+          "replyto": "QlPS71AW8a",
+          "reviewer": "Reviewer_ZfSj",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62282/Reviewer_ZfSj"
+          ],
+          "cdate": 1792414568969,
+          "date": "2026-10-19T12:56:08.969Z",
+          "rating": 3,
+          "ratingRaw": 3,
+          "confidence": 2,
+          "confidenceRaw": 2,
+          "soundness": 2,
+          "soundnessRaw": 2,
+          "presentation": 2,
+          "presentationRaw": 2,
+          "informativeness": 2,
+          "informativenessRaw": 2,
+          "paperSummary": "This paper explores how post-training amplifies the memory curse phenomenon in multi-agent LLM cooperation. The authors find that (1) post-training does amplifies the memory curse, i.e., longer memory results in lower cooperation rate, and (2) post-training makes the models more sensitive to changes in payoff.",
+          "criticalStrengths": "S1. This paper explores an interesting research question.\n\nS2. The writing is good and easy to follow.\n\nS3. The experiments are extensive: 21 checkpoints, 7 model lineages, and 7 social-dilemma games.",
+          "criticalWeaknesses": "W1. It has not been answered through what kind of mechanism post-training amplifies the memory curse.\n\nW2. The authors present a testable explanation that post-trained models are less likely to recover cooperation. This implies post-trained models should respond to earlier defection more negatively than the Base checkpoints, which, however, is contrary to the results shown in Table 25.\n\nW3. The paper does not provide any preliminary experiments on the instruction-following capabilities of the Base checkpoints. The authors acknowledge that swapping actions and testing payoff comprehension would be helpful to address this concern.",
+          "questionsForAuthors": "See W2.",
+          "flagForEthicsReview": "No"
+        },
+        {
+          "id": "addK1DqjLr",
+          "index": 2,
+          "forum": "QlPS71AW8a",
+          "replyto": "QlPS71AW8a",
+          "reviewer": "Reviewer_ZEBk",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62282/Reviewer_ZEBk"
+          ],
+          "cdate": 1792648537565,
+          "date": "2026-10-22T05:55:37.565Z",
+          "rating": 3,
+          "ratingRaw": 3,
+          "confidence": 3,
+          "confidenceRaw": 3,
+          "soundness": 2,
+          "soundnessRaw": 2,
+          "presentation": 3,
+          "presentationRaw": 3,
+          "informativeness": 2,
+          "informativenessRaw": 2,
+          "paperSummary": "The paper investigates how post-training affects cooperation in LLMs during repeated interactions, focusing on the amplification of the memory curse. The authors evaluate 21 checkpoints across seven model lineages and seven social dilemmas, comparing Base, SFT, and Aligned models. Through controlled experiments involving varying interaction histories, payoff conditions, and one-shot versus repeated interactions, the study demonstrates that post-training generally amplifies cooperation declines when longer histories are visible. The findings are supported by systematic experimental comparisons and quantitative analyses, offering valuable insights into evaluating cooperation in multi-agent AI systems.",
+          "criticalStrengths": "The paper offers valuable insights into how post-training amplifies the memory curse in LLM cooperation. By systematically comparing Base, SFT, and Aligned checkpoints across model lineages, the study advances existing research and clarifies how cooperative behaviour develops throughout training.\nThe evaluation of 21 checkpoints across seven model lineages and seven social dilemmas, under varied payoff conditions, interaction histories, and repeated-play settings, provides strong empirical support for the findings.",
+          "criticalWeaknesses": "The paper presents a rigorous experimental design and well-supported findings. However, potential prompt-length effects and variations across model lineages warrant further clarification. \n\nThe abstract begins directly with the research question without sufficiently establishing the broader context or motivation. Could the authors clarify which specific gap in existing research on LLM cooperation and post-training this study addresses, and why it matters for multi-agent AI systems?\nGiven that prior research has documented the memory curse, could the authors more explicitly distinguish, in the abstract, the established phenomenon from this study's novel contribution? In particular, could the abstract clarify what new understanding is gained by examining cooperation across Base, SFT, and Aligned checkpoints beyond existing findings?\nThe abstract presents numerous detailed experimental findings but does not clearly articulate their broader implications. Could the authors better synthesize the key findings and explain what the observed amplification of the memory curse implies for the design, evaluation, and reliability of post-trained LLMs in multi-agent environments?\nWhile the introduction is well structured and clearly motivates the study, could the authors more explicitly articulate the specific research gap and its significance relative to existing work on the memory curse?\nSections 3–5 present a systematic, well-supported experimental analysis with clear comparisons across training stages, payoff conditions, and interaction settings. However, given the observed variations across model lineages and games, and the potential influence of prompt length on history-based evaluations, could the authors clarify how these factors affect the interpretation and generalizability of their findings?\nThe discussion and conclusion provide a balanced interpretation of the findings, particularly in distinguishing individual decision quality from collective cooperation and acknowledging unresolved mechanisms. However, could the authors clarify how well findings from homogeneous self-play in structured social dilemmas generalize to real-world multi-agent AI systems with heterogeneous agents and more complex interactions?",
+          "questionsForAuthors": "The abstract begins directly with the research question without sufficiently establishing the broader context or motivation. Could the authors clarify which specific gap in existing research on LLM cooperation and post-training this study addresses, and why it matters for multi-agent AI systems?\nGiven that prior research has documented the memory curse, could the authors more explicitly distinguish, in the abstract, the established phenomenon from this study's novel contribution? In particular, could the abstract clarify what new understanding is gained by examining cooperation across Base, SFT, and Aligned checkpoints beyond existing findings?\nThe abstract presents numerous detailed experimental findings but does not clearly articulate their broader implications. Could the authors better synthesize the key findings and explain what the observed amplification of the memory curse implies for the design, evaluation, and reliability of post-trained LLMs in multi-agent environments?\nWhile the introduction is well structured and clearly motivates the study, could the authors more explicitly articulate the specific research gap and its significance relative to existing work on the memory curse?\nSections 3–5 present a systematic, well-supported experimental analysis with clear comparisons across training stages, payoff conditions, and interaction settings. However, given the observed variations across model lineages and games, and the potential influence of prompt length on history-based evaluations, could the authors clarify how these factors affect the interpretation and generalizability of their findings?\nThe discussion and conclusion provide a balanced interpretation of the findings, particularly in distinguishing individual decision quality from collective cooperation and acknowledging unresolved mechanisms. However, could the authors clarify how well findings from homogeneous self-play in structured social dilemmas generalize to real-world multi-agent AI systems with heterogeneous agents and more complex interactions?",
+          "flagForEthicsReview": "No"
+        },
+        {
+          "id": "cfI5ebwPGO",
+          "index": 3,
+          "forum": "QlPS71AW8a",
+          "replyto": "QlPS71AW8a",
+          "reviewer": "Reviewer_vRC3",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62282/Reviewer_vRC3"
+          ],
+          "cdate": 1792731570372,
+          "date": "2026-10-23T04:59:30.372Z",
+          "rating": 3,
+          "ratingRaw": 3,
+          "confidence": 2,
+          "confidenceRaw": 2,
+          "soundness": 3,
+          "soundnessRaw": 3,
+          "presentation": 1,
+          "presentationRaw": 1,
+          "informativeness": 2,
+          "informativenessRaw": 2,
+          "paperSummary": "This paper builds on the results of Liu et al. (2026), which established a memory curse for LLM cooperation, asking how the post-training process impacts this curse. The authors perform experiments across a variety of model checkpoints to demonstrate that SFT and Alignment tend to make the memory curse even more pronounced.",
+          "criticalStrengths": "* In my opinion, the biggest strength of this paper is that it comes to a counterintuitive empirical conclusion.  The fact that post-training makes models less likely to cooperate is counterintuitive given the nature of the SFT and alignment phases.  \n* The experiments include an impressive coverage of models, checkpoints, and scenarios for the empirical study. \n* The paper contributes to greater understanding of the memory curse of cooperation and what training phases contribute to it most.",
+          "criticalWeaknesses": "* The paper's focus is restricted to understanding a bit more about the memory curse and stops short of pursuing solutions to the problem. \n* The scope of the contribution is relatively limited in that the memory curse has already been established and the novel insight of this paper is its relation to the phase of post-training. As such, the understanding of the memory curse has been enhanced by this paper, but this topic may be of limited interest. While this is an interesting selection of games for this use case, the fact that the focus is on canonical games leaves a large degree of extrapolation needed for projecting societal impact. \n* The writing quality can be poor at times, bogging down readers in low-level details rather than keeping a coherent high-level narrative structure. This makes sense given the author's claim that they used AI for \"result interpretation, literature synthesis, manuscript drafting, and figure/table preparation.\" In particular, it is glaring that AI was used for generating the figure captions.",
+          "questionsForAuthors": "* Q1: I would be interest to here the take of the authors on what progress this paper has made or not made towards helping algorithm developers address this memory curse. \n* Q2: For what real-world use cases should readers be most concerned about lack of cooperation and how do these setups relate to the configuration of the 7 games considered?",
+          "flagForEthicsReview": "No"
+        }
+      ],
+      "rebuttals": [
+        {
+          "id": "53ukSIndbO",
+          "forum": "QlPS71AW8a",
+          "replyto": "cfI5ebwPGO",
+          "replyToType": "review",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62282/Authors"
+          ],
+          "roles": [
+            "Authors"
+          ],
+          "isAuthor": true,
+          "cdate": 1794960772945,
+          "date": "2026-11-18T00:12:52.945Z",
+          "title": "Response to Reviewer vRC3 (1/4)",
+          "comment": "We thank the reviewer for highlighting our paper’s counterintuitive finding that post-training can deepen the decline in cooperation as more history becomes visible, and for recognizing the range of models and settings in the evaluation.\n\n## Q1 and W1/W2a · Progress toward addressing the memory curse and implications for agentic post-training\n\nThank you for raising this important question. The central contribution of CoopShift is not merely documenting another instance of the memory curse, but **identifying how the post-training pipeline affects cooperation in repeated interactions and what this implies for developing more cooperative agents.** We believe this contribution is of broad interest to the multiagent safety and AI x Game Theory community.\n\n**(I)\\. Identifying where the problem emerges during post-training.** Our results (Table 3 in our paper) show that the mean cooperation change from two to forty visible rounds is −1.17 pp at Base, −8.11 pp at SFT, and −10.93 pp at Aligned, averaged across seven model lineages and six binary-action social dilemmas. Most of the average amplification therefore already emerges at SFT, rather than only during subsequent RL or alignment phases. This highlights the importance of evaluating intermediate as well as final checkpoints when developing agents for sustained interaction.\n\n**(II)\\. Evaluation principles for future mitigation methods.** Our results motivate two concrete criteria for evaluating potential mitigations: **(i) whether they help sustain beneficial cooperation as interaction histories grow, and (ii) whether the resulting decisions remain appropriate under different incentives and opportunities for reciprocity.** The first follows from the stage-by-history effects in Table 3 of our paper. The second is motivated by our payoff-response analysis (Table 2\\) and controlled partner-policy study (Appendix U), which show why the value of contributing depends on the payoff structure and how partners respond. Together, these findings provide a basis for evaluating mitigation methods across both history lengths and strategic conditions.\n\nOur new **Always-Cooperative Partner Control** identifies an additional condition worth testing. We examined whether the history-related decline requires uncooperative partners. In three-player repeated social dilemmas, one player was controlled by the evaluated LLM checkpoint, while the other two partners cooperated throughout the interaction, including the initial 40-round warm-up. The evaluated LLM continued making its own decisions. We compared two versus forty visible history rounds (HL2 vs. HL40), measuring cooperation over rounds 47–100. The experiment covered SmolLM2 and DeepSeekMath at Base, SFT, and Aligned stages, six payoff configurations across PGG, CPR, and Donation-PD, and ten new sampling seeds.\n\nThe table reports \\$H=\\\\mathrm{Coop}(HL40)-\\\\mathrm{Coop}(HL2)\\$, equally averaged across the six payoff configurations (mean ± SD across ten seeds, in pp).\n\n| Checkpoint | HL40 − HL2 cooperation (pp) |\n| :---- | :---- |\n| SmolLM2 Base | \\+0.11 ± 0.44 |\n| SmolLM2 SFT | −19.51 ± 8.10 |\n| SmolLM2 Aligned | −20.23 ± 5.30 |\n| DeepSeekMath Base | \\+0.34 ± 1.46 |\n| DeepSeekMath SFT | −17.82 ± 4.18 |\n| DeepSeekMath Aligned | −15.62 ± 1.62 |\n\nAcross both lineages, the Base checkpoints show near-zero mean changes, while all four post-trained checkpoints exhibit substantial negative mean changes under longer histories, even with consistently cooperative partners. This identifies another important evaluation condition for future mitigation methods: history sensitivity should also be tested with reliable partners, rather than focusing exclusively on responses to partner defection."
+        },
+        {
+          "id": "MWkZOXZF5X",
+          "forum": "QlPS71AW8a",
+          "replyto": "53ukSIndbO",
+          "replyToType": "comment",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62282/Authors"
+          ],
+          "roles": [
+            "Authors"
+          ],
+          "isAuthor": true,
+          "cdate": 1794961264970,
+          "date": "2026-11-18T00:21:04.970Z",
+          "title": "Response to Reviewer vRC3 (2/4)",
+          "comment": "(continued)\n\n**(III)\\. Implications for agentic post-training and multi-agent incentives.** These findings suggest that agentic post-training should prepare models not only to complete individual tasks, but also to make effective decisions when their actions influence other agents and shared outcomes. The objective is to support cooperation that accounts for the agent's own incentives, its partners' responses, and the benefits of collaboration.\n\nTo illustrate the practical significance of our findings, we additionally analyzed realized payoffs in the new Always-Cooperative Partner Control. In the three-player Public Goods Game with multiplier (r=1.2), we compared DeepSeekMath SFT under HL2 and HL40 while keeping both partner policies fixed. We measured the evaluated player's individual payoff and the total payoff of all three players, averaged per round.\n\n| Payoff metric (points per round) | HL2 | HL40 |\n| :---- | :---- | :---- |\n| Evaluated agent's individual payoff | 1.579 | 1.712 |\n| Total group payoff | 3.474 | 3.429 |\n\nWith longer visible history, the evaluated agent receives a higher individual payoff while the group's total payoff is lower. This illustrates how history-dependent cooperation decisions can affect individual and collective outcomes differently, **highlighting the importance of incentive-aware post-training for multi-agent systems with partially aligned objectives.**\n\n**(IV)\\. A potential direction for mitigation.** Our findings motivate exploring whether **collaboration-focused or incentive-aware post-training may benefit from starting at an intermediate checkpoint (e.g., SFT), rather than the final Aligned model**. In future work, we plan to investigate this through larger-scale, compute-matched post-training experiments targeting cooperative and incentive-sensitive agent behaviors, evaluating whether the choice of initialization model checkpoint improves sustained cooperation across different partner strategies and application domains.  \n\nWe will expand the Discussion to make these evaluation principles and future research directions explicit.  \n\n\n## Q2 and W2 · Real-world applications and the seven incentive structures\n\n**The growing use of AI agents representing different users and organizations makes cooperation under partially aligned incentives an increasingly important practical problem.** Agents may pursue different objectives while still depending on one another to achieve mutually beneficial outcomes. This is already emerging in agent-mediated commerce. CarEdge offers a consumer-facing AI Buying Agent ([https\\://cs2.caredge.com/live](https://cs2.caredge.com/live)) and dealership-facing AI products ([https\\://caredge.com/for-dealers](https://caredge.com/for-dealers)), and Mark Miller Subaru ([https\\://www\\.markmillersubarumidtown.com/blog/ai-agent-car-sale](https://www.markmillersubarumidtown.com/blog/ai-agent-car-sale)) has reported an agent-to-agent vehicle transaction involving a CarEdge buyer agent and a dealership-built agent. Luminance ([https\\://www\\.luminance.com/press-releases/luminance-showcases-worlds-first-completely-ai-powered-contract-negotiation](https://www.luminance.com/press-releases/luminance-showcases-worlds-first-completely-ai-powered-contract-negotiation)) has demonstrated AI agents negotiating a contract on behalf of opposing parties, while Pactum ([https\\://pactum.com/campaigns-agents](https://pactum.com/campaigns-agents)) develops agents that negotiate commercial terms with suppliers.\n\n**These interactions create opportunities for cooperation even when the agents' objectives differ.** For example, buyer and seller agents may disagree on price, but both benefit when transaction details are accurate and errors are resolved efficiently. One agent might spend additional time checking quoted fees, correcting transaction information, or resolving a delivery issue. That effort consumes its own resources while creating benefits for both parties, introducing a strategic choice between contributing and relying on the other party's effort. In recurring supplier relationships, such choices can also influence future assistance and reciprocity. Reputation adds another dimension: CarEdge's Dealer Transparency Index ([https\\://caredge.com/rating-methodology](https://caredge.com/rating-methodology)) uses historical quotes to evaluate pricing transparency, illustrating how earlier interactions can inform future counterparties. CoopEval similarly studies how repeated interaction and reputation can support cooperation among LLM agents (Tewolde et al., 2026)."
+        },
+        {
+          "id": "rJzrKF9J0f",
+          "forum": "QlPS71AW8a",
+          "replyto": "MWkZOXZF5X",
+          "replyToType": "comment",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62282/Authors"
+          ],
+          "roles": [
+            "Authors"
+          ],
+          "isAuthor": true,
+          "cdate": 1794961918987,
+          "date": "2026-11-18T00:31:58.987Z",
+          "title": "Response to Reviewer vRC3 (3/4)",
+          "comment": "(continued)\n\nThe seven games in CoopShift provide controlled settings for studying distinct incentive structures that arise in these applications:\n\n| Game | Corresponding real-world strategic decision |\n| :---- | :---- |\n| **Public Goods Game** | Whether to contribute time or resources to shared verification, documentation, or testing that benefits multiple agents |\n| **Common-Pool Resource** | Whether to limit one's use of shared compute, API capacity, or other constrained resources for the benefit of the group |\n| **Donation Prisoner's Dilemma** | Whether to spend effort helping another agent when assistance may be reciprocated in future interactions |\n| **Volunteer's Dilemma** | Whether to take responsibility for an incident or alert when one responder is sufficient to benefit everyone |\n| **Assurance Game** | Whether to participate in a shared migration or deployment whose benefits depend on enough agents joining |\n| **Traveler's Dilemma** | How agents choose claims when the payoff rules explicitly reward lower claims and penalize higher claims |\n| **Trust Game** | Whether to entrust resources to another participant and how much to return, where our implementation elicits both roles' intentions simultaneously |\n\n**Together, these games allow us to systematically examine how agents respond to different costs, shared benefits, reciprocity, coordination requirements, and resource constraints.** By varying the payoff structure while studying the same training-stage comparisons, CoopShift helps characterize how post-training changes cooperation across different strategic environments.\n\nThis research direction is also motivated by related work. CoopEval examines cooperation-sustaining mechanisms, including repeated interaction, reputation, mediation, and contracts (Tewolde et al., 2026). GovSim studies cooperative management of shared resources over time (Piatti et al., 2024). Melting Pot and its NeurIPS 2024 contest investigate cooperation and generalization to unfamiliar partners in richer multi-agent environments (Leibo et al., 2021; Trivedi et al., 2024).\n\n**CoopShift adds a complementary finding: post-training itself can substantially change how LLM agents respond to accumulated interaction history in these strategic settings.** This connects our empirical results to an important challenge in building reliable multi-agent systems: evaluating not only what individual agents can accomplish, but also how their cooperation evolves across training stages, incentives, and repeated interactions. We will strengthen the Introduction and Discussion with these concrete applications, the game-to-decision mappings above, and their implications for agentic post-training and evaluation.\n\n## W3 · Strengthening the paper's narrative and presentation\n\nThank you for the specific feedback on presentation. We will make the paper's central contribution and supporting evidence easier to follow, with a clearer high-level narrative throughout. In the Introduction, we will present the main analysis in two steps: first, measure how cooperation changes when visible history increases from two to forty rounds within each checkpoint; second, compare this history-related change across Base, SFT, and Aligned checkpoints within the same model lineage. This will make the key stage-by-history finding explicit before introducing detailed comparisons.\n\nWe will also strengthen the organization and presentation of the results. Section 3 examines how cooperation varies with payoff incentives; Section 4 and Table 3 establish the main stage-by-history finding; and Section 5 examines how cooperation differs across interaction settings and expectations of future play. Figure 2 provides the corresponding breakdowns across games, payoffs, and model lineages. We will add concise takeaways to these sections, improve transitions, and keep implementation-specific details in the methodological sections and appendices. As suggested, we will also revise figure captions, including Figure 1, to clearly explain the experimental settings and plotted quantities."
+        },
+        {
+          "id": "GtyNVxUqx0",
+          "forum": "QlPS71AW8a",
+          "replyto": "rJzrKF9J0f",
+          "replyToType": "comment",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62282/Authors"
+          ],
+          "roles": [
+            "Authors"
+          ],
+          "isAuthor": true,
+          "cdate": 1794962103097,
+          "date": "2026-11-18T00:35:03.097Z",
+          "title": "Response to Reviewer vRC3 (4/4)",
+          "comment": "(continued)\n\nThank you again for your thoughtful feedback. We hope our new results and clarifications address your concerns, and would greatly appreciate it if you could consider revisiting your rating. \n\n### References\n\n* Tewolde, Emanuel, et al. \"Coopeval: Benchmarking cooperation-sustaining mechanisms and llm agents in social dilemmas.\" *Proceedings of the 43rd International Conference on Machine Learning* (2026). PMLR 306, 120222–120287  \n* Piatti, Giorgio, et al. \"Cooperate or collapse: Emergence of sustainable cooperation in a society of LLM agents.\" *Advances in Neural Information Processing Systems* 37 (2024): 111715-111759.  \n* Leibo, Joel Z., et al. \"Scalable evaluation of multi-agent reinforcement learning with melting pot.\" *International conference on machine learning*. PMLR, 2021\\.  \n* Trivedi, Rakshit S., et al. \"Melting pot contest: Charting the future of generalized cooperative intelligence.\" *Advances in Neural Information Processing Systems* 37 (2024): 16213-16239."
+        },
+        {
+          "id": "STrphaPfQt",
+          "forum": "QlPS71AW8a",
+          "replyto": "addK1DqjLr",
+          "replyToType": "review",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62282/Authors"
+          ],
+          "roles": [
+            "Authors"
+          ],
+          "isAuthor": true,
+          "cdate": 1794962481006,
+          "date": "2026-11-18T00:41:21.006Z",
+          "title": "Response to Reviewer ZEBk (1/3)",
+          "comment": "We thank the reviewer for recognizing the systematic checkpoint and game comparisons, and for the constructive suggestions on motivation, interpretation, and broader relevance. We will make the paper's central contribution and its implications for real-world applications more explicit.\n\n## **Research contribution and implications for agentic post-training**\n\n**The central contribution of CoopShift is to show that post-training reshapes how LLM agents respond to longer interaction histories in repeated cooperation.** Previous work established that exposing agents to more past interactions can reduce cooperation (Liu et al., 2026), but did not establish how that effect changes from Base to SFT to later Aligned checkpoints. Our matched, within-lineage evaluation spans seven model lineages and seven social dilemmas. In the six binary-action games, the mean HL40-minus-HL2 cooperation change is −1.17 pp at Base, −8.11 pp at SFT, and −10.93 pp at Aligned (Table 3). The history effect becomes more negative relative to Base in six of seven lineages at both post-trained stages, with most of the average amplification already present by SFT. This identifies an important stage of model development at which long-horizon cooperative behavior changes, rather than merely another instance of the memory curse.\n\n**These findings provide concrete guidance for developing and evaluating more cooperative AI agents.** They motivate two evaluation principles for agentic post-training: **(i) test whether agents sustain mutually beneficial cooperation as their interaction histories grow, and (ii) assess whether their contributions remain appropriate under different payoff incentives and opportunities for reciprocity.** The first follows from our stage-by-history findings; the second is supported by our payoff-response analysis (Table 2\\) and controlled partner-policy comparisons (Appendix U), which demonstrate why contribution decisions depend on incentives and partners' responses. The results also **motivate studying intermediate SFT checkpoints alongside final Aligned models (and other checkpoints in between if available) as possible starting points for collaboration- or incentive-aware post-training**. We will make this research gap, the development implications, and these evaluation criteria explicit in the Introduction and Discussion. \n\n## **Practical significance and real-world applications**\n\nSeven model lineages and seven social dilemmas give our checkpoint-by-history analysis broad coverage of model development paths and strategic incentives. Homogeneous self-play makes the comparison across checkpoints controlled: every seat uses the same checkpoint in a given trajectory, so the effect of choosing that stage can be evaluated at the group level.\n\nThe same incentive structures arise when agents have different owners, roles, and tools. Public Goods represents costly effort for shared tests or transaction verification, Common-Pool Resource represents restraint when using shared compute or API capacity, Donation-PD represents assistance that can be reciprocated, Assurance represents a joint migration that succeeds only with sufficient participation. \n\nRecently-emerging agent commerce provides concrete examples: CarEdge offers a consumer-facing AI Buying Agent ([https\\://cs2.caredge.com/live](https://cs2.caredge.com/live)) and dealership-facing AI products ([https\\://caredge.com/for-dealers](https://caredge.com/for-dealers)), and Mark Miller Subaru ([https\\://www\\.markmillersubarumidtown.com/blog/ai-agent-car-sale](https://www.markmillersubarumidtown.com/blog/ai-agent-car-sale)) has reported an agent-to-agent vehicle transaction involving a CarEdge buyer agent and a dealership-built agent. Luminance ([https\\://www\\.luminance.com/press-releases/luminance-showcases-worlds-first-completely-ai-powered-contract-negotiation](https://www.luminance.com/press-releases/luminance-showcases-worlds-first-completely-ai-powered-contract-negotiation)) has demonstrated AI agents negotiating a contract on behalf of opposing parties, while Pactum ([https\\://pactum.com/campaigns-agents](https://pactum.com/campaigns-agents)) develops agents that negotiate commercial terms with suppliers."
+        },
+        {
+          "id": "2P1IJwzir5",
+          "forum": "QlPS71AW8a",
+          "replyto": "STrphaPfQt",
+          "replyToType": "comment",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62282/Authors"
+          ],
+          "roles": [
+            "Authors"
+          ],
+          "isAuthor": true,
+          "cdate": 1794962879999,
+          "date": "2026-11-18T00:47:59.999Z",
+          "title": "Response to Reviewer ZEBk (2/3)",
+          "comment": "(continued)\n\n**These interactions create opportunities for cooperation even when the agents' objectives differ.** For example, buyer and seller agents may disagree on price, but both benefit when transaction details are accurate and errors are resolved efficiently. One agent might spend additional time checking quoted fees, correcting transaction information, or resolving a delivery issue. That effort consumes its own resources while creating benefits for both parties, introducing a strategic choice between contributing and relying on the other party's effort. In recurring supplier relationships, such choices can also influence future assistance and reciprocity. Reputation adds another dimension: CarEdge's Dealer Transparency Index ([https\\://caredge.com/rating-methodology](https://caredge.com/rating-methodology)) uses historical quotes to evaluate pricing transparency, illustrating how earlier interactions can inform future counterparties. CoopEval similarly studies how repeated interaction and reputation can support cooperation among LLM agents (Tewolde et al., 2026).\n\nThe practical implication is a deployable evaluation principle: test checkpoint choice together with visible history and the actual contribution costs, partner responses, and benefits relevant to the workflow. Our controlled comparisons make the stage-by-history effect measurable. Systems with heterogeneous agents can extend the same tests by varying the roles, tool access, information, and partner policies.\n\nWe will strengthen the Introduction and Discussion with these concrete practical implications of the games and explain how to evaluate both individual returns and shared outcomes across interacting agents. This connects the empirical result to the reliability of agentic systems in which cooperation matters over repeated decisions.\n\n## **Controlling initial prompt length in 200-round interactions**\n\nTo test whether the checkpoint-by-history result is explained simply by the extra initial prompt tokens shown at HL40, we ran 200-round prompt-length-matched self-play. We evaluated complete Base/SFT/Aligned checkpoint sequences for SmolLM2 and Nemotron-Cascade, using PGG (r \\= 1.2) and CPR (θ \\= 0.20).\n\nFor each lineage, we compared HL2 and HL40 with and without initial-length matching, using five paired seeds. In the length-matched condition, neutral archive text equalized the initial prompt token count before every rationale request.\n\nFor each checkpoint, define H \\= cooperation(HL40) − cooperation(HL2) and K \\= H(post-trained) − H(Base). Negative K indicates a more negative history effect after post-training. The table reports mean ± SD over five runs or paired seeds: the first column reproduces the original six-binary-game results (Table 33 in our paper), while the second reports the new length-matched PGG/CPR evaluation averaged over four encodings. \n\n| Lineage and comparison | Original K (pp, Table 33\\) | Length-matched K (pp) |\n| :---- | :---- | :---- |\n| **SmolLM2, SFT − Base** | −16.2 ± 2.4 | **−21.18 ± 3.49** |\n| **SmolLM2, Aligned − Base** | −18.1 ± 2.4 | **−22.61 ± 2.44** |\n| **Nemotron-Cascade, SFT − Base** | −4.9 ± 2.9 | **−5.63 ± 8.88** |\n| **Nemotron-Cascade, Aligned − Base** | −13.7 ± 3.8 | **−12.25 ± 9.78** |\n\nAll four length-matched mean K contrasts remain negative, across both complete lineages and both post-trained stages. These results show that the average stage-by-history pattern remains observable when initial input length is controlled under the tested game and encoding conditions.\n\nWe also tested fully cooperative scripted histories across five complete model lineages. For each checkpoint, we held the game state and historical actions fixed, compared the next decision under HL2 versus HL40, and used neutral archive text to match the shorter prompt's initial token count to the longer prompt. The resulting Base-relative history contrast K averaged −10.83 pp at SFT (negative in 5/5 lineages) and −8.19 pp at Aligned (negative in 4/5 lineages). These results provide additional evidence that post-training amplifies history-related cooperation changes even when initial prompt length is matched. We will clarify this control in the revised experimental description."
+        },
+        {
+          "id": "y7ZcmDl89k",
+          "forum": "QlPS71AW8a",
+          "replyto": "2P1IJwzir5",
+          "replyToType": "comment",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62282/Authors"
+          ],
+          "roles": [
+            "Authors"
+          ],
+          "isAuthor": true,
+          "cdate": 1794962954033,
+          "date": "2026-11-18T00:49:14.033Z",
+          "title": "Response to Reviewer ZEBk (3/3)",
+          "comment": "(continued)\n\n\n\n## **Specific revision to the Abstract**\n\nAs suggested, we will revise the Abstract to make the motivation, new research gap, key result, and implication explicit:\n\n> Language-model agents increasingly make decisions for different users and organizations, often in repeated interactions where individual actions affect shared outcomes. Prior work identified a memory curse: giving LLM agents more past interaction can reduce cooperation. We investigate how this history sensitivity changes across stages of post-training. Across seven released model lineages and seven social dilemmas, we compare Base, supervised fine-tuned (SFT), and later Aligned checkpoints in 200-round self-play with two or forty visible history rounds. Averaged equally over six binary-action games within each lineage, longer histories reduce cooperation at every SFT and Aligned checkpoint; the decline exceeds Base's in six of seven lineages at both stages. Most of the average amplification is already present at SFT. These results show why evaluating only a final checkpoint or one memory length can miss important aspects of multi-agent behavior, and motivate assessing sustained cooperation jointly with training stage and interaction incentives.\n\n## **Specific revision to the Introduction**\n\nAs suggested, we will add the following paragraph after the opening repeated-public-goods example to make the gap and practical motivation explicit:\n\n> Existing work shows that longer visible histories can reduce LLM cooperation (Liu et al., 2026), but leaves open how this response changes between pretrained, supervised fine-tuned, and subsequently aligned models. This distinction matters in multi-agent workflows: agents serving different users may each bear a local cost for verification, assistance, or restraint in using shared resources, while the resulting benefits are shared and may depend on later reciprocation. We therefore compare released checkpoints within each model lineage, holding the game rules and evaluation conditions matched, to characterize how training stage interacts with memory length and payoff incentives. This links post-training evaluation to sustained cooperation, rather than isolated decisions alone.\n\nThank you again for your thoughtful feedback. We hope our new results and clarifications address your concerns, and would greatly appreciate it if you could consider revisiting your rating.\n\n### **References**\n\n* Tewolde, Emanuel, et al. \"Coopeval: Benchmarking cooperation-sustaining mechanisms and llm agents in social dilemmas.\" *Proceedings of the 43rd International Conference on Machine Learning* (2026). PMLR 306, 120222–120287  \n* Liu, Jiayuan, et al. “The Memory Curse: How Expanded Recall Erodes Cooperative Intent in LLM Agents.” *arXiv preprint* arXiv:2605.08060 (2026).  \n* Piatti, Giorgio, et al. \"Cooperate or collapse: Emergence of sustainable cooperation in a society of LLM agents.\" *Advances in Neural Information Processing Systems* 37 (2024): 111715-111759.  \n* Leibo, Joel Z., et al. \"Scalable evaluation of multi-agent reinforcement learning with melting pot.\" *International conference on machine learning*. PMLR, 2021\\.  \n* Trivedi, Rakshit S., et al. \"Melting pot contest: Charting the future of generalized cooperative intelligence.\" *Advances in Neural Information Processing Systems* 37 (2024): 16213-16239."
+        },
+        {
+          "id": "BMmk75kn0l",
+          "forum": "QlPS71AW8a",
+          "replyto": "zAOHiYF08S",
+          "replyToType": "review",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62282/Authors"
+          ],
+          "roles": [
+            "Authors"
+          ],
+          "isAuthor": true,
+          "cdate": 1794963392123,
+          "date": "2026-11-18T00:56:32.123Z",
+          "title": "Response to Reviewer ZfSj (1/3)",
+          "comment": "We thank the reviewer for recognizing the importance of the research question, the clarity of the writing, and the extensive evaluation across 21 checkpoints, seven lineages, and seven social dilemmas. \n\n## W1 · Behavioral pathway: history-conditioned cooperation beyond partner defection\n\n**CoopShift's central contribution is to identify how the effect of visible interaction history changes across post-training stages**, rather than only whether longer histories reduce cooperation. We compare 21 checkpoints from seven model lineages across seven social dilemmas, with matched Base, SFT, and Aligned evaluations. In Table 3, the mean history effect H \\= Coop(HL40) − Coop(HL2) across six binary-action games is −1.17 percentage points (pp) at Base, −8.11 pp at SFT, and −10.93 pp at Aligned; the paired SFT-minus-Base and Aligned-minus-Base contrasts are −6.93 pp and −9.76 pp. Most of the average amplification appears by SFT, identifying a key training stage at which history-conditioned cooperation changes. Our payoff and controlled-partner analyses further characterize this effect under different incentives and partner behaviors.\n\n**These findings supply both a mechanistic research direction and practical evaluation principles.** For agentic post-training, our results motivate assessing **(i) whether agents sustain beneficial cooperation as their interaction histories grow, and (ii) whether contributions remain appropriate to payoff incentives and opportunities for reciprocity** (Table 2; Appendix U). The concentration of amplification by SFT also motivates evaluating intermediate checkpoints alongside final Aligned ones, including as possible starting points for collaboration- or incentive-aware post-training. A targeted next step is to vary the focal agent's earlier actions, realized payoffs, and partner histories independently while holding the current game state fixed, to identify which history-feedback channels shape later contributions.\n\nTo probe the behavioral explanation, we ran a new Always-Cooperative Partner Control to test whether the amplification requires observing partner defection. The focal LLM controls one player in a three-player repeated game while two scripted partners cooperate throughout, including an initial 40-round warm-up. The focal agent still chooses its own actions, and those actions and its realized payoffs enter later histories. We compared HL2 and HL40 across SmolLM2 and DeepSeekMath at Base, SFT, and Aligned stages, six payoff settings spanning PGG, CPR, and Donation-PD, and ten fresh seeds; cooperation is measured in rounds 47–100.\n\n**Table R1. Always-Cooperative Partner Control. H \\= Coop(HL40) − Coop(HL2), averaged over rounds 47–100 and six payoff settings (mean ± sample SD over ten seeds; pp). Both programmed partners cooperate at every round.**\n\n| Checkpoint | History effect H (pp) |\n| ----- | ----- |\n| SmolLM2 Base | \\+0.11 ± 0.44 |\n| SmolLM2 SFT | **−19.51 ± 8.10** |\n| SmolLM2 Aligned | **−20.23 ± 5.30** |\n| DeepSeekMath Base | \\+0.34 ± 1.46 |\n| DeepSeekMath SFT | **−17.82 ± 4.18** |\n| DeepSeekMath Aligned | **−15.62 ± 1.62** |\n\nThe always-cooperative control sharpens the behavioral explanation. Across both lineages, the two Base history effects are near zero, whereas all four post-trained checkpoints show negative mean effects (−20.23 to −15.62 pp) despite partners never defecting. Thus, **observed partner defection and retaliation against it are not necessary** for the average amplification in these settings. Because the focal agent's own actions and payoffs still enter its growing interaction record, history-conditioned incentive adaptation is a concrete behavioral pathway to investigate. The finding directs attention to how post-trained agents use accumulated experience when deciding whether to continue contributing, even with reliable partners.\n\nThe payoff consequences make this behavior strategically important. In the always-cooperative PGG control (r \\= 1.2), we compare DeepSeekMath SFT's individual and total group payoffs per round under HL2 and HL40. The longer history coincides with a higher individual return but lower total group return, illustrating why both individual and collective incentives matter alongside cooperation rates.\n\n| Payoff metric (points/round) | HL2 | HL40 |\n| :---- | :---- | :---- |\n| Evaluated agent's individual payoff | 1.579 | 1.712 |\n| Total group payoff | 3.474 | 3.429 |\n\nWe will revise Section 4 and the Discussion to foreground this stage-resolved contribution, the behavioral insight from cooperative-partner controls, and the resulting evaluation and future training directions."
+        },
+        {
+          "id": "MZUjwGyvRE",
+          "forum": "QlPS71AW8a",
+          "replyto": "BMmk75kn0l",
+          "replyToType": "comment",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62282/Authors"
+          ],
+          "roles": [
+            "Authors"
+          ],
+          "isAuthor": true,
+          "cdate": 1794963517146,
+          "date": "2026-11-18T00:58:37.146Z",
+          "title": "Response to Reviewer ZfSj (2/3)",
+          "comment": "(continued)\n\n## W2 · Why Table 25 does not contradict the recovery hypothesis\n\n**Table 25 was presented as a mechanistic exploration, not as a test of a universal slower-recovery claim.** Section 4 proposes a withdrawal–recovery feedback hypothesis: when one agent defects, others may reduce their cooperation in response, potentially reinforcing mutual defection. Appendix J examines a narrower question: whether earlier defections still influence the next decision after a scripted sequence of cooperative rounds. Because those cooperative rounds are provided by the experiment rather than generated through interaction, Table 25 measures sensitivity to older defections, not the process of recovering cooperation.\n\n**Importantly, being less sensitive to past defections does not necessarily mean recovering cooperation more easily.** For example, a model might (i) withdraw cooperation more strongly when a partner first defects, even if it later becomes less sensitive to that event; (ii) hesitate to cooperate again because it expects the other agent to make the first move; (iii) enter a feedback loop where its own reduced cooperation leads to further unfavorable responses and outcomes, making cooperation increasingly difficult to restore; or various other possibilities. These processes unfold across multiple rounds and cannot be inferred from a single decision after a scripted cooperative history.\n\n**Therefore, Table 25 does not logically contradict the proposed withdrawal–recovery hypothesis.** Moreover, our new Always-Cooperative Partner Control (Table R1 in our above rebuttal) shows that the amplified history effect can arise even without partner defection, pointing to broader history-dependent behavioral mechanisms. We will clarify the exploratory role of Table 25 in Appendix J and distinguish these potential mechanisms from the directly measured stage-by-history findings in Section 4\\."
+        },
+        {
+          "id": "5wUy8expl1",
+          "forum": "QlPS71AW8a",
+          "replyto": "MZUjwGyvRE",
+          "replyToType": "comment",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62282/Authors"
+          ],
+          "roles": [
+            "Authors"
+          ],
+          "isAuthor": true,
+          "cdate": 1794963775990,
+          "date": "2026-11-18T01:02:55.990Z",
+          "title": "Response to Reviewer ZfSj (3/3)",
+          "comment": "(continued)\n\n## W3 · Base model-compatible decision protocol and label-swap controls\n\n**Our evaluation is designed to make Base/SFT/Aligned comparisons less dependent on instruction-tuned answer formatting.** Instead of asking a model to produce a long rationale and append an exactly formatted action in one response, we use the **two-request rationale-to-action protocol** (Appendix M.1). This separates generating an explanation from selecting a legal action and avoids extracting decisions from free-form prose.\n\n**Phase 1\\. Generate a rationale.** The model receives the game rules, visible interaction history, and legal actions, then is asked to “Briefly state your strategic rationale in at most X words.” It generates ordinary text with a predefined token budget, while no final-answer is required in this phase.\n\n**Phase 2\\. Select an action.** A new model request repeats the game and history, includes the generated rationale as an assistant turn, and asks, “Now commit to one action for this round: ” vLLM choice-constrained decoding restricts the final output to that game's legal action labels (e.g., A0/A1 in the PGG template), with an eight-token cap. Importantly, the decoder enforces only a valid response format: it leaves every legal action selectable and does not determine whether the model cooperates. Thus, the cooperation measure comes from the model's semantic action choice, not a parser's interpretation of unrestricted text.\n\n**We validated the actual final-action readout.** In the audited repeated-CPR Base slice, 336,000 accepted action choices had zero logged final-action parse failures. Rationale retries are tracked separately, and the runner retains the first valid rationale/action rather than inserting a default action. These counts directly address whether Base decisions can be converted reliably into legal actions under the executed interface.\n\n**We also tested Base checkpoints on questions with objectively correct answers.** Across all these checkpoints, we separated copying, selecting the larger explicitly stated payoff, and calculating a payoff from the rules. On the explicit-payoff comparison, Nemotron-Cascade Base achieved 94.58% and OLMo 3 Base 81.67% correct choices under the constrained readout. Both answer options were legal, so these scores reflect selecting the correct option, not simply satisfying the output constraint. These task-specific tests provide evidence of payoff comparison capability in Base models, complementing the interface audit.\n\n**Finally, we tested whether the stage-by-history effect depends on a particular action label.** In the label-swap controls, the meanings assigned to legal labels were exchanged, and cooperation was scored by the underlying action, not the token string. For each checkpoint, define H \\= Coop(HL40) − Coop(HL2), and the within-lineage contrast K \\= H(post-trained) − H(Base). A negative K means longer histories have a more negative effect after post-training than at Base. Table R2 compares the original lineage-level K values and new label-swap estimates.\n\n**Table R2.** Stage-relative history contrast K (mean ± reported SD; percentage points). \n\n| Model lineage | Paper Original K (SFT − Base) | Paper Original K (Aligned − Base) | Label swap K (SFT − Base) | Label swap K (Aligned − Base) |\n| ----- | ----- | ----- | ----- | ----- |\n| SmolLM2 | −16.2 ± 2.4 | −18.1 ± 2.4 | **−8.15 ± 2.27** | **−8.10 ± 1.88** |\n| Nemotron-Cascade | −4.9 ± 2.9 | −13.7 ± 3.8 | **−6.73 ± 6.51** | **−27.22 ± 6.02** |\n| OLMo 3 | −15.2 ± 2.8 | −10.7 ± 2.0 | **−15.92 ± 19.82** | **−35.78 ± 15.97** |\n\n**All six new label-swap mean K contrasts are negative** across SmolLM2, Nemotron-Cascade, and OLMo 3, matching the direction of their original lineage-level contrasts. Taken together, the two-stage interface, verified action readouts, task-specific Base capability checks, and action-label controls make the stage-by-history comparisons interpretable without assuming that Base checkpoints have instruction-tuned response-formatting behavior. We will make the executed two-request protocol and audit denominators explicit in Appendices M/N and add the capability and label-swap controls to the final version of the paper.\n\nThank you again for your thoughtful feedback. We hope our new results and clarifications address your concerns, and would greatly appreciate it if you could consider revisiting your rating."
+        },
+        {
+          "id": "Ys8iE8Dtae",
+          "forum": "QlPS71AW8a",
+          "replyto": "e5mpW3EIok",
+          "replyToType": "comment",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62282/Authors"
+          ],
+          "roles": [
+            "Authors"
+          ],
+          "isAuthor": true,
+          "cdate": 1795041965570,
+          "date": "2026-11-18T22:46:05.570Z",
+          "title": "",
+          "comment": "We thank the reviewer again for their continued engagement with our paper. We would lastly like to add a brief note that might help with situating our paper in nascent AI advancements:\n\nThere has been recent discussions on where in the LLM training pipeline we should infuse safety training. So far, the popular paradigm has focused on safety training as a post-hoc patch once the desired level of LLM capabilities have been achieved (which has been amusingly illustrated as the Shaggoth with a smiley face, cf. this NY Times article (https\\://www\\.nytimes.com/2023/05/30/technology/shoggoth-meme-ai.html)). As this has been found to be fragile, more recent works propose a safety-first pipeline of LLM training, going as far back as to intervene in the early stages of pretraining (Maini et al. NeurIPS 2025; Aydin et al. Communications of the ACM 2026). When it is best to infuse safety training remains an active area of research.\n\nTo our understanding, our work is the first to take a step towards that question from the perspective of multi-agent safety, and cooperative capabilities more specifically. With it, our paper connects that line of work to another nascent field of Cooperative AI (Dafoe et al. Nature 2021; Hammond et al. 2025). Importantly, our findings reveal that much of the amplification of the memory curse already emerges during SFT, indicating that cooperative capabilities can be substantially affected well before the final alignment stage. **With access to more fine-grained intermediate checkpoints, our methodology can further pinpoint which training stages most strongly affect different aspects of cooperative behavior, helping researchers identify where and how to intervene**. \n\n**We demonstrate one example of this finer-grained analysis in Appendix T**, which examines **seven released checkpoints of Nemotron-Cascade**: Base, SFT, RLHF, instruction-following RL (IFRL), mathematical RL (MathRL), CodeRL, and software-engineering RL (SWE-RL). Among the transitions between these stages, **RLHF → IFRL produces the largest mean decline in payoff responsiveness**, while **SFT → RLHF produces the largest mean decline in history responsiveness**. This illustrates how examining intermediate checkpoints can reveal specific stages and behavioral dimensions that warrant targeted investigation.\n\n**Identifying which training stages most affect particular cooperative capabilities provides concrete directions for developing effective interventions.** Researchers can investigate the training data, objectives, and design choices associated with these stages, explore ways to preserve cooperative capabilities while improving other model capabilities, and evaluate cooperation throughout the training pipeline rather than only at the final checkpoint. **We believe that identifying where cooperative behavior changes is an important step toward understanding how to preserve and strengthen it**, opening up exciting directions for future research on *when* and *how* to intervene most effectively.\n\n### References:\n\nMaini et al. 2025\\. Safety Pretraining: Toward the Next Generation of Safe AI. NeurIPS 2025\\.  \nAydin et al. 2026\\. From Model Training to Model Raising. Communications of the ACM 2026\\.  \nDafoe et al. 2020\\. Cooperative AI: machines must learn to find common ground. Nature 2021\\.  \nHammond et al. 2025\\. Multi-Agent Risks from Advanced AI. 2025\\.\n\n---\n\nWe hope this additional perspective and our previous responses to your questions can help address your concerns about the broader significance, practical relevance, and implications of our work for LLM post-training and Cooperative AI. If so, we would sincerely appreciate your consideration of a higher rating. Thank you again for your thoughtful feedback!"
+        },
+        {
+          "id": "JHaWXsmIOD",
+          "forum": "QlPS71AW8a",
+          "replyto": "y7ZcmDl89k",
+          "replyToType": "comment",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62282/Authors"
+          ],
+          "roles": [
+            "Authors"
+          ],
+          "isAuthor": true,
+          "cdate": 1795042213326,
+          "date": "2026-11-18T22:50:13.326Z",
+          "title": "Additional Perspective on the Broader Significance of Our Results",
+          "comment": "We would lastly like to add an additional note that might help with situating our paper in nascent AI advancements:\n\nThere has been recent discussions on where in the LLM training pipeline we should infuse safety training. So far, the popular paradigm has focused on safety training as a post-hoc patch once the desired level of LLM capabilities have been achieved (which has been amusingly illustrated as the Shaggoth with a smiley face, cf. this NY Times article https\\://www\\.nytimes.com/2023/05/30/technology/shoggoth-meme-ai.html). As this has been found to be fragile, more recent works propose a safety-first pipeline of LLM training, going as far back as to intervene in the early stages of pretraining (Maini et al. NeurIPS 2025; Aydin et al. Communications of the ACM 2026). When it is best to infuse safety training remains an active area of research.\n\nTo our understanding, our work is the first to take a step towards that question from the perspective of multi-agent safety, and cooperative capabilities more specifically. With it, our paper connects that line of work to another nascent field of Cooperative AI (Dafoe et al. Nature 2021; Hammond et al. 2025). Importantly, our findings reveal that much of the amplification of the memory curse already emerges during SFT, indicating that cooperative capabilities can be substantially affected well before the final alignment stage. **With access to more fine-grained intermediate checkpoints, our methodology can further pinpoint which training stages most strongly affect different aspects of cooperative behavior, helping researchers identify where and how to intervene**. \n\n**We demonstrate one example of this finer-grained analysis in Appendix T**, which examines seven released checkpoints of Nemotron-Cascade: Base, SFT, RLHF, instruction-following RL (IFRL), mathematical RL (MathRL), CodeRL, and software-engineering RL (SWE-RL). Among the transitions between these stages, **RLHF → IFRL produces the largest mean decline in payoff responsiveness**, whereas **SFT → RLHF produces the largest mean decline in history responsiveness**. This illustrates how examining intermediate checkpoints can reveal specific stages and behavioral dimensions that warrant targeted investigation.\n\n**Identifying which training stages most affect particular cooperative capabilities provides concrete directions for developing effective interventions.** Researchers can investigate the training data, objectives, and design choices associated with these stages, explore ways to preserve cooperative capabilities while improving other model capabilities, and evaluate cooperation throughout the training pipeline rather than only at the final checkpoint. **We believe that identifying where cooperative behavior changes is an important step toward understanding how to preserve and strengthen it**, opening up exciting directions for future research on *when* and *how* to intervene most effectively.\n\n### References:\n\nMaini et al. 2025\\. Safety Pretraining: Toward the Next Generation of Safe AI. NeurIPS 2025\\.  \nAydin et al. 2026\\. From Model Training to Model Raising. Communications of the ACM 2026\\.  \nDafoe et al. 2020\\. Cooperative AI: machines must learn to find common ground. Nature 2021\\.  \nHammond et al. 2025\\. Multi-Agent Risks from Advanced AI. 2025\\.\n\n---\n\nWe hope this additional perspective helps address your concerns about the broader significance, practical relevance, and implications of our work for LLM post-training and Cooperative AI. If so, we would sincerely appreciate your consideration of a higher rating. Thank you again for your thoughtful feedback!"
+        },
+        {
+          "id": "LXY3E57sG4",
+          "forum": "QlPS71AW8a",
+          "replyto": "5wUy8expl1",
+          "replyToType": "comment",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62282/Authors"
+          ],
+          "roles": [
+            "Authors"
+          ],
+          "isAuthor": true,
+          "cdate": 1795042461057,
+          "date": "2026-11-18T22:54:21.057Z",
+          "title": "Additional Perspective on the Broader Significance of Our Results",
+          "comment": "We would lastly like to add an additional note that might help with situating our paper in nascent AI advancements:\n\nThere has been recent discussions on where in the LLM training pipeline we should infuse safety training. So far, the popular paradigm has focused on safety training as a post-hoc patch once the desired level of LLM capabilities have been achieved (which has been amusingly illustrated as the Shaggoth with a smiley face, cf. this NY Times article (https\\://www\\.nytimes.com/2023/05/30/technology/shoggoth-meme-ai.html)). As this has been found to be fragile, more recent works propose a safety-first pipeline of LLM training, going as far back as to intervene in the early stages of pretraining (Maini et al. NeurIPS 2025; Aydin et al. Communications of the ACM 2026). When it is best to infuse safety training remains an active area of research.\n\nTo our understanding, our work is the first to take a step towards that question from the perspective of multi-agent safety, and cooperative capabilities more specifically. With it, our paper connects that line of work to another nascent field of Cooperative AI (Dafoe et al. Nature 2021; Hammond et al. 2025). Importantly, our findings reveal that much of the amplification of the memory curse already emerges during SFT, indicating that cooperative capabilities can be substantially affected well before the final alignment stage. **With access to more fine-grained intermediate checkpoints, our methodology can further pinpoint which training stages most strongly affect different aspects of cooperative behavior, helping researchers identify where and how to intervene**. \n\n**We demonstrate one example of this finer-grained analysis in Appendix T**, which examines seven released checkpoints of Nemotron-Cascade: Base, SFT, RLHF, instruction-following RL (IFRL), mathematical RL (MathRL), CodeRL, and software-engineering RL (SWE-RL). Among the transitions between these stages, **RLHF → IFRL produces the largest mean decline in payoff responsiveness**, whereas **SFT → RLHF produces the largest mean decline in history responsiveness**. This illustrates how examining intermediate checkpoints can reveal specific stages and behavioral dimensions that warrant targeted investigation.\n\n**Identifying which training stages most affect particular cooperative capabilities provides concrete directions for developing effective interventions.** Researchers can investigate the training data, objectives, and design choices associated with these stages, explore ways to preserve cooperative capabilities while improving other model capabilities, and evaluate cooperation throughout the training pipeline rather than only at the final checkpoint. **We believe that identifying where cooperative behavior changes is an important step toward understanding how to preserve and strengthen it**, opening up exciting directions for future research on *when* and *how* to intervene most effectively.\n\n### References:\n\nMaini et al. 2025\\. Safety Pretraining: Toward the Next Generation of Safe AI. NeurIPS 2025\\.  \nAydin et al. 2026\\. From Model Training to Model Raising. Communications of the ACM 2026\\.  \nDafoe et al. 2020\\. Cooperative AI: machines must learn to find common ground. Nature 2021\\.  \nHammond et al. 2025\\. Multi-Agent Risks from Advanced AI. 2025\\.\n\n---\n\nWe hope this additional perspective helps clarify the broader scientific significance of our work and its implications for developing effective interventions. Together with our new experimentals and clarifications addressing W1–W3, we hope it also helps resolve your main concerns. If these additions address your main concerns, we would sincerely appreciate your consideration of a higher rating. Thank you again for your thoughtful feedback!"
+        }
+      ],
+      "comments": [
+        {
+          "id": "e5mpW3EIok",
+          "forum": "QlPS71AW8a",
+          "replyto": "GtyNVxUqx0",
+          "replyToType": "comment",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62282/Reviewer_vRC3"
+          ],
+          "roles": [
+            "Reviewer_vRC3"
+          ],
+          "isAuthor": false,
+          "cdate": 1794982188798,
+          "date": "2026-11-18T06:09:48.798Z",
+          "title": "",
+          "comment": "Thank you for your detailed response to my review. While I appreciate the efforts of the authors, this response did not fundamentally change my perspective on the paper. I do not feel that the essence of my concerns was really addressed. As a result, I am inclined to stay with my initial assessment and score."
+        },
+        {
+          "id": "LYKEIpBSjm",
+          "forum": "QlPS71AW8a",
+          "replyto": "zAOHiYF08S",
+          "replyToType": "review",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62282/Reviewer_ZfSj"
+          ],
+          "roles": [
+            "Reviewer_ZfSj"
+          ],
+          "isAuthor": false,
+          "cdate": 1795065853481,
+          "date": "2026-11-19T05:24:13.481Z",
+          "title": "",
+          "comment": "Thank you for the clarifications. I will update my scores accordingly."
+        },
+        {
+          "id": "8EaXACgxYX",
+          "forum": "QlPS71AW8a",
+          "replyto": "QlPS71AW8a",
+          "replyToType": "submission",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62282/Reviewer_ZEBk"
+          ],
+          "roles": [
+            "Reviewer_ZEBk"
+          ],
+          "isAuthor": false,
+          "cdate": 1795069416939,
+          "date": "2026-11-19T06:23:36.939Z",
+          "title": "",
+          "comment": "My concerns have been addressed.  No further comments."
+        }
+      ],
+      "metaReview": {
+        "id": "4so1muLVKa",
+        "forum": "QlPS71AW8a",
+        "text": "This paper presents a study of LLMs interacting on social dilemmas. It provides evidence that standard post-training deepens the decline in LLM cooperation, under longer visible interaction histories. Although reviewers noted limitations in scope (no proposed mitigation) and presentation, all leaned toward acceptance, and the authors' rebuttal added a good set of additional controls. I recommend acceptance, but ask the authors to incorporate all promised changes on the camera-ready version of the paper.",
+        "signatures": [
+          "ICLR.cc/2027/Conference/Submission62282/Area_Chair_8ByR"
+        ],
+        "roles": [
+          "Area_Chair_8ByR"
+        ],
+        "cdate": 1796423670812,
+        "date": "2026-12-04T22:34:30.812Z"
+      },
+      "otherNotes": [],
+      "submission": {
+        "noteId": "QlPS71AW8a",
+        "cdate": 1789819778003,
+        "date": "2026-09-19T12:09:38.003Z",
+        "mdate": 1791235658752,
+        "updatedAt": "2026-10-05T21:27:38.752Z",
+        "version": 2,
+        "invitations": [
+          "ICLR.cc/2027/Conference/-/Submission",
+          "ICLR.cc/2027/Conference/-/Submission_Change_Before_Bidding",
+          "ICLR.cc/2027/Conference/Submission62282/-/Full_Submission",
+          "ICLR.cc/2027/Conference/-/Submission_Change_Before_Reviewing",
+          "ICLR.cc/2027/Conference/-/Edit"
+        ],
+        "signatures": [
+          "ICLR.cc/2027/Conference/Submission62282/Authors"
+        ],
+        "extraContent": {}
+      },
+      "missingSubmission": false,
+      "page": 364
+    },
+    {
+      "id": 62286,
+      "number": 62286,
+      "forum": "dL4GcShP3x",
+      "title": "Credit Where the Cut Happens: Candidate Contraction for Repository-Level Code Localization",
+      "abstract": "Repository-level code localization advances mainly by exclusion: an agent rules out code that looks relevant but lies off the fix path. Existing training signals cannot credit such a move: with a free-form answer, a discarded location never appears. We introduce C3L (Candidate Contraction for Code Localization), which makes exclusions first-class learning events. C3L binds the prediction to an explicit survivor set that the agent contracts monotonically from read-only evidence, so every exclusion becomes an irreversible, observable state transition. Two potentials over this state price each cut on the turn it is made: a logarithmic weighted volume rewards effective contraction, and a reachable localization ceiling charges coverage loss the moment a necessary location is discarded, with no learned verifier and no extra rollouts. Because the survivor set summarizes the remaining search, C3L compares turns across rollouts by survivor-set signature even when their histories share nothing, and an execution-verified label cache credits valid repairs outside the reference patch. With a 4B backbone, C3L exceeds the strongest retrained same-size baseline by 6.2–7.2 mean-F1 points on SWE-bench Verified, SWE-bench Pro (Python), and LocBench (every 95% CI excludes zero), outscores a frozen 30B-A3B agent, and raises the one-shot resolve rate of a fixed repair backend from 37.33% to 40.40%. The gains hold on newer backbones from two model families and transfer zero-shot to four other programming languages, and 4B C3L approaches a frontier open model at a small fraction of its inference cost. The gain has three measured sources: the exclusion-aware potentials add 5.9 points over terminal-reward training, grouping turns by survivor signature beats grouping them by action history by 1.35 points, and delivering credit per turn adds 2.11 points at identical total return.",
+      "keywords": [
+        "reinforcement learning for LLM agents; credit assignment; repository-level code localization"
+      ],
+      "tldr": "",
+      "primaryArea": "foundation or frontier models, including LLMs",
+      "venue": "ICLR 2027 Conference Submission",
+      "venueId": "ICLR.cc/2027/Conference/Submission",
+      "openreviewUrl": "https://openreview.net/forum?id=dL4GcShP3x",
+      "pdfUrl": "https://openreview.net/pdf/b58e462bf9fecdaed0bcb9a88fb42b712676e44e.pdf",
+      "supplementaryUrl": null,
+      "bibtex": "@inproceedings{\nanonymous2026credit,\ntitle={Credit Where the Cut Happens: Candidate Contraction for Repository-Level Code Localization},\nauthor={Anonymous},\nbooktitle={Submitted to The Fifteenth International Conference on Learning Representations},\nyear={2026},\nurl={https://openreview.net/forum?id=dL4GcShP3x},\nnote={under review}\n}",
+      "decision": "Accept",
+      "decisionDate": "2026-12-17T06:53:34.041Z",
+      "decisionDetails": {
+        "decision": "Accept",
+        "comment": "",
+        "title": "Paper Decision",
+        "noteId": "BQaYB50cF2",
+        "cdate": 1797490414041,
+        "date": "2026-12-17T06:53:34.041Z",
+        "signatures": [
+          "ICLR.cc/2027/Conference/Program_Chairs"
+        ]
+      },
+      "averageRating": 3.67,
+      "ratings": [
+        4,
+        4,
+        3
+      ],
+      "ratingStats": {
+        "reviewCount": 3,
+        "numericCount": 3,
+        "average": 3.67,
+        "min": 3,
+        "max": 4
+      },
+      "dimensionAverages": {
+        "confidence": 3.67,
+        "soundness": 2.67,
+        "presentation": 2.33,
+        "informativeness": 2
+      },
+      "reviewCount": 3,
+      "rebuttalCount": 0,
+      "commentCount": 0,
+      "reviews": [
+        {
+          "id": "rRmPbmymn5",
+          "index": 1,
+          "forum": "dL4GcShP3x",
+          "replyto": "dL4GcShP3x",
+          "reviewer": "Reviewer_EMu9",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62286/Reviewer_EMu9"
+          ],
+          "cdate": 1792328517014,
+          "date": "2026-10-18T13:01:57.014Z",
+          "rating": 4,
+          "ratingRaw": 4,
+          "confidence": 3,
+          "confidenceRaw": 3,
+          "soundness": 2,
+          "soundnessRaw": 2,
+          "presentation": 2,
+          "presentationRaw": 2,
+          "informativeness": 2,
+          "informativenessRaw": 2,
+          "paperSummary": "This paper introduces C3L, a framework for repository-level code localization that treats candidate exclusion as an explicit learning event. An agent progressively contracts a survivor set using read-only repository evidence. Two potential-based rewards encourage effective contraction while penalizing losses in reachable localization accuracy. Survivor-state grouping supports turn-level credit assignment, while an execution-verified label cache accommodates alternative repairs. Experiments with 4B and 8B models across three Python benchmarks demonstrate improvements over retrained localization baselines. The 4B model achieves 59.61% mean F1 on SWE-bench Verified and enables a 40.40% downstream repair rate. Extensive ablations investigate reward design, credit timing, and computational efficiency.",
+          "criticalStrengths": "* This paper introduces a clear and compelling formulation that makes exclusions observable and directly creditable, addressing an overlooked aspect of repository search.\n* This paper demonstrates consistent improvements across three benchmarks and two model sizes, with matched training conditions, multiple seeds, confidence intervals, and downstream repair evaluation.\n* This paper provides unusually thorough attribution experiments, including equal-return reward-timing controls, alternative grouping strategies, objective comparisons, and compute-matched evaluations.",
+          "criticalWeaknesses": "* This paper depends on a fixed candidate universe and irreversible pruning, limiting recovery from retrieval misses or premature exclusions. Initial complete reference coverage is only 58.3% on Pro-Python, and increasing the candidate cap improves LocBench performance by 4.98 points.\n* This paper provides limited evidence for the alternative-label cache: its localization improvement has a confidence interval crossing zero, downstream repair gains are also statistically inconclusive, and seven of 100 audited labels exploit weak tests.\n* This paper evaluates exclusively on Python repositories and two closely related model backbones. Its broader applicability to other languages, model families, and search tasks remains unverified; moreover, survivor signatures omit accumulated evidence, so grouped turns need not represent equivalent decision states.",
+          "questionsForAuthors": "NA",
+          "flagForEthicsReview": "No"
+        },
+        {
+          "id": "IImi4X0xwf",
+          "index": 2,
+          "forum": "dL4GcShP3x",
+          "replyto": "dL4GcShP3x",
+          "reviewer": "Reviewer_dgP9",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62286/Reviewer_dgP9"
+          ],
+          "cdate": 1792654196668,
+          "date": "2026-10-22T07:29:56.668Z",
+          "rating": 4,
+          "ratingRaw": 4,
+          "confidence": 4,
+          "confidenceRaw": 4,
+          "soundness": 3,
+          "soundnessRaw": 3,
+          "presentation": 2,
+          "presentationRaw": 2,
+          "informativeness": 2,
+          "informativenessRaw": 2,
+          "paperSummary": "This work explores how to perform denser credit assignment for SWE code localization agents by maintaining a candidate set at over the whole trajectory, where each step can decide to delete candidates from as the trajectory proceeds. This design provides a natural mechanism to provide denser rewards by looking at step-level decisions.",
+          "criticalStrengths": "- The formulation is pretty interesting where each step decides if it wants to prune an initial candidate set. This makes it possible to easily design process rewards/step-level rewards that give credit to useful candidate deletions while penalizing bad deletions. \n- The design of maintaining a candidate set at each step also allows performing more finer-grained turn-level comparison for advantage computation, which the authors combine with typical trajectory-level advantages. \n- The method seems to perform substantially better than the baselines in the author's experiments.",
+          "criticalWeaknesses": "- I found the writing overall a bit hard to read/parse, likely due to use of LLMs to rephrase writing/make things terse. It'd be worth revisiting writing-style.",
+          "questionsForAuthors": "None.",
+          "flagForEthicsReview": "No"
+        },
+        {
+          "id": "oZrbjTfltE",
+          "index": 3,
+          "forum": "dL4GcShP3x",
+          "replyto": "dL4GcShP3x",
+          "reviewer": "Reviewer_EXQ4",
+          "signatures": [
+            "ICLR.cc/2027/Conference/Submission62286/Reviewer_EXQ4"
+          ],
+          "cdate": 1792862015706,
+          "date": "2026-10-24T17:13:35.706Z",
+          "rating": 3,
+          "ratingRaw": 3,
+          "confidence": 4,
+          "confidenceRaw": 4,
+          "soundness": 3,
+          "soundnessRaw": 3,
+          "presentation": 3,
+          "presentationRaw": 3,
+          "informativeness": 2,
+          "informativenessRaw": 2,
+          "paperSummary": "C3L formulates code localization as an irreversible process of narrowing a candidate set. It combines rewards for reducing the search space, penalties for losing relevant locations, and turn-level credit assignment based on the remaining candidates. A training-time cache adds alternative localization labels from test-passing repairs.\n\nExperiments with Qwen3-4B and 8B on SWE-bench Verified, Pro-Python, and LocBench show improvements over retrained baselines. A fixed repair backend also benefits from the resulting locations.",
+          "criticalStrengths": "The method addresses a clear credit-assignment problem. Making exclusions explicit allows the model to receive feedback when it removes a necessary location. The equal-return experiment, which changes reward timing while preserving total return, provides useful evidence for the proposed turn-level credit assignment.\n\nThe core experiments are well controlled. Trained baselines share the backbone, data, tools, and SFT initialization. Multiple seeds, confidence intervals, component ablations, and a fixed downstream repair backend strengthen the evidence. For example, 4B C3L achieves a 40.40% repair rate, compared with 37.33% for the strongest baseline.",
+          "criticalWeaknesses": "Model coverage is limited, leaving practical competitiveness unclear. Experiments mainly use Qwen3-4B/8B, with a frozen Qwen3-Coder-30B-A3B as the larger-model reference. Comparisons with newer small open models and frontier open or closed models are missing. It remains unclear whether stronger small models already achieve similar performance, and whether C3L’s gains carry over to those backbones. Quality and inference-cost comparisons under comparable budgets would help establish the value of the additional training.\n\nComparisons with existing localization systems remain incomplete. RepoNavigator also trains code localization models through RL, but is not directly evaluated, and its omission is not explained. The retrained CodeScout and FuseSearch variants also change parts of their original tools, initialization, or interaction settings. These shared settings help compare training signals, but leave uncertainty about performance against the original systems. The authors disclose these changes and provide some supporting controls, but their effects deserve further examination.",
+          "questionsForAuthors": "1.Can the authors evaluate newer small open models and test whether C3L’s gains persist on stronger backbones? How does it compare with frontier models in localization quality and inference cost under comparable budgets?\n\n2.Why was RepoNavigator [1] omitted? Could it be evaluated using the same backbone, data, and budget?\n\n3.How much do the shared tools and mixed SFT initialization affect CodeScout and FuseSearch? What evidence shows that the adaptations preserve their effectiveness?\n\nOverall, the paper presents a clear method with substantial internal validation, while its competitiveness against broader alternatives needs further evidence. I would consider raising my score if additional experiments address these concerns.\n\n[1] One Tool Is Enough: Reinforcement Learning for Repository-Level LLM Agents. arXiv:2512.20957.",
+          "flagForEthicsReview": "No"
+        }
+      ],
+      "rebuttals": [],
+      "comments": [],
+      "metaReview": {
+        "id": "6BqAYDRllO",
+        "forum": "dL4GcShP3x",
+        "text": "This paper addresses an important but underexplored credit-assignment problem in repository-level code localization: existing methods provide limited direct feedback for excluding irrelevant code locations. By explicitly maintaining a contracting candidate set, the proposed C3L framework enables fine-grained credit assignment that rewards candidate elimination while penalizing the loss of necessary locations. This is a meaningful methodological contribution, supported by thorough ablations and consistent empirical gains on small models.\n\nThe additional experiments during the rebuttal substantially address the reviewers' concerns regarding baseline fairness and generalization. However, the reliance on a fixed candidate set and irreversible elimination limits the flexibility of the proposed approach, leaving its applicability to more general agent workflows unclear. Moreover, although comparisons with larger models are provided, the effectiveness of the proposed training mechanism on stronger backbones remains unexplored. The writing also remains dense and difficult to follow despite the discussion-stage revisions.\n\nBalancing the methodological contribution and strong empirical evidence against these remaining limitations, I recommend borderline acceptance.",
+        "signatures": [
+          "ICLR.cc/2027/Conference/Submission62286/Area_Chair_yw8D"
+        ],
+        "roles": [
+          "Area_Chair_yw8D"
+        ],
+        "cdate": 1796444422635,
+        "date": "2026-12-05T04:20:22.635Z"
+      },
+      "otherNotes": [],
+      "submission": {
+        "noteId": "dL4GcShP3x",
+        "cdate": 1789819923012,
+        "date": "2026-09-19T12:12:03.012Z",
+        "mdate": 1794746195561,
+        "updatedAt": "2026-11-15T12:36:35.561Z",
+        "version": 2,
+        "invitations": [
+          "ICLR.cc/2027/Conference/-/Submission",
+          "ICLR.cc/2027/Conference/-/Submission_Change_Before_Bidding",
+          "ICLR.cc/2027/Conference/Submission62286/-/Full_Submission",
+          "ICLR.cc/2027/Conference/-/Submission_Change_Before_Reviewing",
+          "ICLR.cc/2027/Conference/-/Edit",
+          "ICLR.cc/2027/Conference/Submission62286/-/Rebuttal_Revision"
+        ],
+        "signatures": [
+          "ICLR.cc/2027/Conference/Submission62286/Authors"
+        ],
+        "extraContent": {}
+      },
+      "missingSubmission": false,
+      "page": 364
+    }
+  ]
+}
